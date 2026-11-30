@@ -55,3 +55,22 @@ APK candidates: `dyson_link` (literal), `my_dyson` (matches the `my_dyson` grant
 2. response_type=token / hybrid acceptance for that client (rows 9–10) → token leak.
 3. Social id_token exchange aud/iss validation (needs a Google/Apple id_token sample).
 4. Enumerate `dyson_e2e_tests` grant requirements at /connect/token.
+
+## Additional auth/authorization endpoints discovered in DEX (2026-11-30)
+Base likely `appapi.cp.dyson.com` unless noted. To be confirmed live.
+- `/v1/applinking/alexa/authorize` — Alexa account-linking authorize (pairs with `alexa` scope + `/callback/alexa/prod/link` deeplink)
+- `/v2/authorize/iot-credentials` — IoT credential issuance (device cred minting — authz?)
+- `/v1/ai-assistant/auth/code` — AI assistant auth-code (pairs with `agentic-ai-public` scope)
+- `/v1/authorization/unauthenticated/persistedToken` — **UNAUTHENTICATED token endpoint — investigate first**
+- `/v1/authorization/authenticated/accessToken`, `/v1/authorization/renewToken`
+- `/v1/auth/migrate`, `/v1/auth/revoke`
+- `/v1/oauth2/token` — app-side token endpoint (distinct from IdentityServer `/connect/token`)
+- `/v1/mfsauth/user/generate-challenge`, `/v1/mfsauth/user/token/token_to_code`, `/v1/mfsauth/user/verify-credential` — passwordless/MFA ("token_to_code" exchange worth probing)
+- `/v3/userregistration/email/verify`, `/v3/userregistration/email/userstatus` — **user-enumeration candidates**
+- `/v1/device/client-metadata`, `/v1/embedded-service-config` (Salesforce chat config)
+
+## Client_id status
+Server-issued via an "auth discover" response; not a static literal; `CLIENT_ID_PREFIX` built at
+runtime. Blind-guessing 6 candidates against `/connect/authorize` all returned `unauthorized_client`
+(decoded from the IdentityServer error page). => must capture one real `/connect/authorize` from a
+live login (web or app) to get a valid client_id + its registered redirect_uri + scope + response_type.
