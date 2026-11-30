@@ -1,0 +1,10 @@
+{
+  "baseURL": "$token_domain$/v1",
+  "cleanMapsPath": "clean-maps",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

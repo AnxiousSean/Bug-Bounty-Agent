@@ -1,0 +1,11 @@
+{
+    "lastUploadedLogRecordIDsURL": "$token_domain$/v1/telemetry/device/%s/logs",
+    "timesyncLogsURL": "$token_domain$/v1/telemetry/device/%s/timesync",
+    "sessionDataURL": "$token_domain$/v1/telemetry/device/%s/sessions?start=%s&end=%s",
+    "dependencies": [
+        {
+            "fileName": "domainConfig.json",
+            "directoryName": "domains"
+        }
+    ]
+}

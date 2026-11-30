@@ -1,0 +1,24 @@
+{
+  "machineInfoURL": "$token_domain$/v1/provisioningservice/devices/%s",
+  "currentReleaseURL": "$token_domain$/v1/assets/devices/%s/currentrelease",
+  "pendingReleaseURL": "$token_domain$/v1/assets/devices/%s/pendingrelease",
+  "otaCheckURL": "$token_domain$/v1/assets/devices/%s/versions/%s",
+  "locationKeyURL": "$token_domain$/v1/environment/location/search?text=%s&language=%s",
+  "locationAvailabilityURL": "$token_domain$/v1/environment/location/availabilitystate?key=%s",
+  "locationURL": "$token_domain$/v1/environment/devices/%s/location",
+  "timeZoneURL": "$token_domain$/v1/machine/%s/timezone",
+  "notificationsURL": "$token_domain$/v1/notifier/applications/%s/permissions",
+  "removeMachineURL": "$token_domain$/v1/provisioningservice/manifest/%s",
+  "dstURL":"$token_domain$/v1/environment/location/dst?timezone=%s",
+  "productCodeURL": "$token_leapApiDomain$/apiman-gateway/dyson/machines/1.0/%s/serialprefix/%s?baseSiteId=gb&format=json",
+  "purchaseLinkURL": "$token_domain$/v1/purchaseoptions?serial=%s&market=%s&language=%s&purchaseType=%s&campaignSource=%s",
+  "expertContentURL": "$token_domain$/v1/expert-content/%s/%s",
+  "personalizedExpertContentURL": "$token_domain$/v1/personalized-content/%s?locale=%s",
+  "dynamicContentURL": "$token_domain$/v1/content-delivery/assets",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

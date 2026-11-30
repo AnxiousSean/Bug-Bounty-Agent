@@ -1,0 +1,9 @@
+{
+  "troubleshootingURL": "$token_domain$/v1/troubleshooting?serial=%s&market=%s&language=%s&campaignSource=%s",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

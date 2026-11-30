@@ -1,0 +1,10 @@
+{
+    "scheduleURL": "$token_domain$/v1/unifiedscheduler/%s/events?productType=%s",
+    "scheduleBinURL": "$token_domain$/v1/unifiedscheduler/%s/app/schedule.bin",
+    "dependencies": [
+        {
+            "fileName": "domainConfig.json",
+            "directoryName": "domains"
+        }
+    ]
+}

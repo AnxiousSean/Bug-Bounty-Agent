@@ -1,0 +1,12 @@
+{
+    "legacyEnvironmentalDataDailyURL": "$token_domain$/v1/messageprocessor/devices/%s/environmentdailyhistory",
+    "legacyEnvironmentalDataWeeklyURL": "$token_domain$/v1/messageprocessor/devices/%s/environmentweeklyhistory",
+    "environmentalDataDailyURL": "$token_domain$/v1/messageprocessor/devices/%s/environmentdata/daily",
+    "environmentalDataWeeklyURL": "$token_domain$/v1/messageprocessor/devices/%s/environmentdata/weekly",
+    "dependencies": [
+        {
+            "fileName": "domainConfig.json",
+            "directoryName": "domains"
+        }
+    ]
+}

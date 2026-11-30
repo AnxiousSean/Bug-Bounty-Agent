@@ -1,0 +1,11 @@
+{
+  "lastUploadedLogRecordIDsURL": "$token_domain$/v1/floorcare/telemetry/%s/logs",
+  "timesyncLogsURL": "$token_domain$/v1/floorcare/telemetry/%s/timesync",
+  "cleanSessionURL": "$token_domain$/v1/floorcare/telemetry/%s/sessions",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

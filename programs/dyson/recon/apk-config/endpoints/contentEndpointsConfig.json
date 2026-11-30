@@ -1,0 +1,11 @@
+{
+  "shopContentURL": "$plugin_domain$/v1/app-ui/content/shop/%s?market=%s&locale=%s",
+  "sectionContentURL": "$plugin_domain$/v1/app-ui/content/sections/%s?market=%s",
+  "personalizedContentURL": "$plugin_domain$/v2/personalized-content/%s?locale=%s&market=%s",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

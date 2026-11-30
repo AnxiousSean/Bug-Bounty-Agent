@@ -1,0 +1,12 @@
+{
+    "environmentalDataURL": "$token_domain$/v1/environment/devices/%s/data?language=%s",
+    "environmentalDataHelpURL": "$token_domain$/v1/environment/devices/%s/help?language=%s",
+    "environmentalDataForGeographicalPositionURL": "$token_domain$/v1/environment/devices/%s/data/geopos?latitude=%s&longitude=%s&language=%s",
+    "environmentalDataHelpForGeographicalPositionURL": "$token_domain$/v1/environment/devices/%s/help/geopos?latitude=%s&longitude=%s&language=%s",
+    "dependencies": [
+        {
+            "fileName": "domainConfig.json",
+            "directoryName": "domains"
+        }
+    ]
+}

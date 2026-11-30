@@ -1,0 +1,10 @@
+{
+    "cleanHistoryURL": "$token_domain$/v1/assets/devices/%s/cleanhistory?culture=%s",
+    "mapVisualizerURL": "$token_domain$/v1/mapvisualizer/devices/%s/map/%s",
+    "dependencies": [
+        {
+            "fileName":"domainConfig.json",
+            "directoryName":"domains"
+        }
+    ]
+}

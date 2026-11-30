@@ -1,0 +1,9 @@
+{
+  "machineAttributeUrl": "$token_domain$/v1/content-delivery/pats",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

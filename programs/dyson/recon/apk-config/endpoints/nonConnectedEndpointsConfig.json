@@ -1,0 +1,9 @@
+{
+  "machineRegistrationURL": "$token_domain$/v1/ncp/register",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

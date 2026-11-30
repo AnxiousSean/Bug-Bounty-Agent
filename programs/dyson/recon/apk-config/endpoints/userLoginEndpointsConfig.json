@@ -1,0 +1,15 @@
+{
+  "authURL": "$plugin_domain$/v3/userregistration/authenticate",
+  "regURL": "$plugin_domain$/v3/userregistration/register",
+  "mobileRegURL": "$plugin_domain$/v3/userregistration/mobile/auth",
+  "otpVerificationURL": "$plugin_domain$/v3/userregistration/mobile/verify",
+  "passResetURL": "$plugin_domain$/v1/userregistration/passwordreset",
+  "ownershipURL": "$plugin_domain$/v1/userregistration/ownership",
+  "emailAuthURL": "$plugin_domain$/v3/userregistration/email/auth",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+<manifest versionCode="35380" versionName="6.4.26460" compileSdkVersion="36" compileSdkVersionCodename="16" requiredSplitTypes="base__abi,base__density" splitTypes="" package="com.dyson.mobile.android" platformBuildVersionCode="36" platformBuildVersionName="16">
+  <uses-sdk minSdkVersion="29" targetSdkVersion="36">
+  <uses-permission name="android.permission.RECEIVE_BOOT_COMPLETED">
+  <uses-permission name="android.permission.BLUETOOTH" maxSdkVersion="30">
+  <uses-permission name="android.permission.FOREGROUND_SERVICE">
+  <uses-permission name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE">
+  <uses-permission name="android.permission.FOREGROUND_SERVICE_DATA_SYNC">
+  <uses-permission name="android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND">
+  <uses-permission name="android.permission.POST_NOTIFICATIONS">
+  <uses-permission name="android.permission.BLUETOOTH_CONNECT">
+  <uses-permission name="android.permission.BLUETOOTH_SCAN" usesPermissionFlags="0x10000">
+  <uses-feature name="android.software.companion_device_setup" required="false">
+  <queries >
+    <intent >
+      <action name="android.intent.action.DIAL">
+    <intent >
+      <action name="android.intent.action.SENDTO">
+      <data scheme="mailto">
+    <intent >
+      <action name="android.intent.action.VIEW">
+      <data scheme="http">
+    <intent >
+      <action name="android.intent.action.VIEW">
+      <data scheme="https">
+    <intent >
+      <action name="android.intent.action.VIEW">
+      <data mimeType="video/*">
+    <package name="com.amazon.dee.app">
+    <package name="com.facebook.katana">
+    <package name="com.facebook.lite">
+    <package name="com.facebook.orca">
+    <package name="com.facebook.mlite">
+    <package name="com.facebook.android">
+    <package name="com.kakao.talk">
+    <package name="com.whatsapp">
+    <package name="com.dyson.wmgr">
+    <intent >
+      <action name="android.media.action.IMAGE_CAPTURE">
+    <intent >
+      <action name="android.intent.action.VIEW">
+      <category name="android.intent.category.BROWSABLE">
+      <data scheme="https">
+    <intent >
+      <action name="android.support.customtabs.action.CustomTabsService">
+    <package name="com.venmo">
+    <package name="com.paypal.android.p2pmobile">
+  <uses-permission name="android.permission.ACCESS_WIFI_STATE">
+  <uses-permission name="android.permission.CHANGE_NETWORK_STATE">
+  <uses-permission name="android.permission.ACCESS_NETWORK_STATE">
+  <uses-feature name="android.hardware.camera.any">
+  <uses-permission name="android.permission.CAMERA">
+  <uses-permission name="android.permission.BLUETOOTH_ADMIN" maxSdkVersion="30">
+  <uses-permission name="android.permission.ACCESS_BACKGROUND_LOCATION">
+  <uses-permission name="android.permission.ACCESS_FINE_LOCATION">
+  <uses-permission name="android.permission.ACCESS_COARSE_LOCATION">
+  <uses-permission name="android.permission.INTERNET">
+  <uses-permission name="android.permission.CHANGE_WIFI_MULTICAST_STATE">
+  <uses-permission name="android.permission.CHANGE_WIFI_STATE">
+  <uses-permission name="android.permission.REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE">
+  <uses-permission name="android.permission.WAKE_LOCK">
+  <uses-permission name="android.permission.WRITE_EXTERNAL_STORAGE" maxSdkVersion="28">
+  <uses-permission name="android.permission.READ_EXTERNAL_STORAGE">
+  <uses-permission name="android.permission.EXPAND_STATUS_BAR">
+  <uses-permission name="com.dyson.mobile.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION">
+  <uses-permission name="com.google.android.c2dm.permission.RECEIVE">
+  <uses-permission name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE">
+  <uses-permission name="com.google.android.gms.permission.AD_ID">
+  <uses-permission name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION">
+  <uses-permission name="android.permission.ACCESS_ADSERVICES_AD_ID">
+  <uses-permission name="android.permission.USE_BIOMETRIC">
+  <uses-permission name="android.permission.USE_FINGERPRINT">
+  <permission name="com.dyson.mobile.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" protectionLevel="0x2">
+  <application theme="0x7f150012" label="0x7f1401df" icon="0x7f100000" name="com.dyson.mobile.android.DysonApplication" allowBackup="false" supportsRtl="true" extractNativeLibs="false" resizeableActivity="false" supportsPictureInPicture="false" networkSecurityConfig="0x7f170002" appComponentFactory="androidx.core.app.CoreComponentFactory" requestLegacyExternalStorage="true" enableOnBackInvokedCallback="false">
+    <uses-library name="org.apache.http.legacy" required="false">
+    <activity theme="0x7f150337" name="com.dyson.mobile.android.launch.LaunchActivity" exported="true" screenOrientation="1" intentMatchingFlags="0x2">
+      <intent-filter >
+        <action name="android.intent.action.MAIN">
+        <category name="android.intent.category.LAUNCHER">
+    <activity theme="0x7f150337" name="com.dyson.mobile.android.applink.AppLinkEntryActivity" exported="true" launchMode="2" screenOrientation="1" intentMatchingFlags="0x2">
+      <intent-filter autoVerify="true">
+        <action name="android.intent.action.VIEW">
+        <category name="android.intent.category.DEFAULT">
+        <category name="android.intent.category.BROWSABLE">
+        <data scheme="https">
+        <data host="auth.cp.dyson.com">
+        <data host="qr.cp.dyson.com">
+        <data host="qr.cp.dyson.cn">
+        <data host="qr.cpstage.dyson.cn">
+        <data host="qr.cpppe.dyson.com">
+        <data host="product.cp.dyson.com">
+        <data host="product.cpppe.dyson.com">
+        <data host="nfc.cp.dyson.com">
+        <data host="nfc.cpsi.dyson.com">
+        <data host="product.cpppe.dyson.com">
+        <data pathPrefix="/callback/alexa/prod/link">
+        <data path="/connect/authorize">
+        <data pathPrefix="/add/">
+        <data pathPrefix="/recipe/">
+        <data pathPrefix="/share/">
+        <data pathPrefix="/support/">
+        <data pathPrefix="/appstore/">
+        <data pathPrefix="/product/">
+      <intent-filter >
+        <action name="android.nfc.action.NDEF_DISCOVERED">
+        <category name="android.intent.category.DEFAULT">
+        <data scheme="https">
+        <data host="nfc.cp.dyson.com">
+        <data host="nfc.cpsi.dyson.com">
+        <data pathPrefix="/product/">
+      <intent-filter autoVerify="true">
+        <action name="android.intent.action.VIEW">
+        <category name="android.intent.category.DEFAULT">
+        <category name="android.intent.category.BROWSABLE">
+        <data scheme="https">
+        <data host="auth.cp.dyson.com">
+        <data host="auth.cpppe.dyson.com">
+        <data path="/oauth2redirect">
+    <activity name="com.dyson.mobile.android.termsandprivacy.TermsOfUseAndPrivacyActivity" screenOrientation="1">
+    <activity theme="0x7f150015" name="com.dyson.mobile.android.getconnected.legacy.GetConnectedActivity" screenOrientation="1">
+    <activity theme="0x7f150015" name="com.dyson.mobile.android.getconnected.WelcomeActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.home.HomeActivity" exported="false" screenOrientation="1">
+    <activity theme="0x7f150336" name="com.dyson.mobile.android.salesforce.SalesforceMarketingCloudWebViewActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.updaterequired.UpdateRequiredActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.inbox.InboxActivity" screenOrientation="1">
+    <receiver name="com.dyson.mobile.android.backgroundexecution.DeviceBootBroadcastReceiver" exported="true" intentMatchingFlags="0x2">
+      <intent-filter >
+        <action name="android.intent.action.BOOT_COMPLETED">
+    <service name="com.dyson.mobile.android.backgroundexecution.deviceconnected.BluetoothConnectedForegroundService" foregroundServiceType="0x11">
+    <receiver name="com.dyson.mobile.android.backgroundexecution.deviceconnected.BluetoothConnectedBroadcastReceiver" exported="true" intentMatchingFlags="0x2">
+      <intent-filter >
+        <action name="android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED">
+    <service name="com.dyson.mobile.android.backgroundexecution.companiondeviceservice.DeviceInRangeBackgroundService">
+    <service name="com.dyson.mobile.android.backgroundexecution.companiondeviceservice.DeviceInRangeCompanionDeviceService" permission="android.permission.BIND_COMPANION_DEVICE_SERVICE" exported="true" intentMatchingFlags="0x2">
+      <intent-filter >
+        <action name="android.companion.CompanionDeviceService">
+    <receiver name="com.dyson.mobile.android.backgroundexecution.backgroundscan.onfound.BluetoothAdvertFoundBroadcastReceiver" exported="false">
+    <service name="com.dyson.mobile.android.backgroundexecution.backgroundscan.onfound.BluetoothAdvertFoundBackgroundService" exported="false">
+    <service name="com.dyson.mobile.android.machine.lec.manifestota.service.ManifestOtaForegroundService" exported="false" foregroundServiceType="0x11">
+    <property name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" value="true">
+    <meta-data name="firebase_crashlytics_collection_enabled" value="false">
+    <meta-data name="firebase_analytics_collection_enabled" value="false">
+    <meta-data name="firebase_messaging_auto_init_enabled" value="false">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.machinescan.webregisteredmachines.addmachine.AddWebRegisteredMachineActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.bleconnection.bleclientconnectionjourney.BleConnectionJourneyActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.enablewifi.EnableWifiActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.enablelocation.EnableLocationActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.headsup.switchon.HeadsUpSwitchOnActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.headsup.locatewifi.HeadsUpLocateWifiActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.headsup.wifistate.HeadsUpWifiStateActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.clouddriven.addproduct.AddProductActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.aplist.machineaplist.ApListActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.password.machinepassword.MachinePasswordActivity" screenOrientation="1" windowSoftInputMode="0x14">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.password.homepassword.gen1.Gen1HomePasswordActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.machineconnection.MachineConnectionActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.machinescan.MachineScanActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.userguidance.steps.ap.ApUserGuidanceStepsActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.userguidance.steps.subsequent.SubsequentUserGuidanceActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.nomachinefound.NoMachineFoundActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.question.OwnershipQuestionActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.machinename.OwnershipMachineNameActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.purchasedate.OwnershipPurchaseDateActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.autoupdate.OwnershipAutoUpdateActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.otarequired.OwnershipOtaRequiredActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.justusing.OwnershipJustUsingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.claiminfo.OwnershipClaimInfoActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.enablebluetooth.EnableBluetoothActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.bluetoothpermission.BluetoothPermissionActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.bleconnection.GattConnectionActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.bleconnection.GattConnectionNdsActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.userguidance.steps.ble.BleUserGuidanceStepsActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.userguidance.stepsnds.troubleshootnds.TroubleshootNdsGuidanceActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.retry.OwnershipFailureActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.troubleconnecting.TroubleConnectingActivity" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.connectionjourney.changewifijourney.ChangeWifiActivity" launchMode="2" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.connectionjourney.changewifijourney.ChangeWifiNdsActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.preflightchecks.PreflightChecksActivity" screenOrientation="1">
+    <activity theme="0x7f150331" name="com.dyson.mobile.android.connectionjourney.addbyserial.AddBySerialActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.nonconnected.SerialNumberBasedMachineRegistrationActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.machineprefixcheck.MachinePrefixCheckActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectionjourney.ownership.OwnershipActivity" screenOrientation="1">
+    <service name="com.dyson.mobile.android.connectionjourney.bleconnection.GattConnectionJourneyService" exported="false">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.onboarding.AudioOnboardingActivity" screenOrientation="1" configChanges="0x480">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.home571.soundcontrol.AudioSoundControlActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.settings.filtermanagement.AudioFilterManagementActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.home571.fancontrol.AudioAirFlowControlActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.interruptions.faults.showmehowactivity.ShowMeHowActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.home.interruptions.help.AudioHowToActivity" screenOrientation="1">
+    <activity theme="0x7f150333" name="com.dyson.mobile.android.audio.bonding.coordinator.BondingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.settings.accessories.earcushions.AudioEarCushionActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.home571.help.livegraph.AudioLiveGraphHelpActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.home571.help.history.AudioHistoryGraphHelpActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.audio.settings.AudioSettingsActivity" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.audio.home571.external.AutoUpdateExternalLocationPrerequisiteActivity" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.audio.home.sessionhistory.SessionHistoryNdsActivity" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.audio.home.anc.AncActivity" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.audio.home.equalization.EqualizerActivity" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.audio.home.audiosource.AudioSourcesActivity" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.audio.home.customisation.CustomisationActivity" screenOrientation="1">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.audio.home.settings.removeproduct.RemoveProductActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.cat6.engineeringui.historicdata.HistoricDataAttemptsActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.cat6.engineeringui.historicdata.HistoricDataSingleAttemptActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.cat6.ui.onboarding.language.OwnershipLanguageActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.cat6.ui.home.settingtab.remove.ConnectedFloorcareRemoveMachineActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.cat6.ui.home.ConnectedFloorcareHostActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.connectedhaircare.ui.home.ConnectedHaircareHostActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.interactableec.control.ECControlActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.interactableec.control.oscillation.AdvancedOscillationControlActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.interactableec.control.oscillation.BarrelOscillationControlActivity" screenOrientation="1">
+    <activity theme="0x7f150015" name="com.dyson.mobile.android.interactableec.control.sleeptimer.SleepTimerControlActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.interactableec.settings.ECSettingsActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.interactableec.settings.waterhardness.ECWaterHardnessActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.interactableec.settings.filter.filtermanagement.ECFilterManagementActivity" screenOrientation="1">
+    <activity theme="0x7f1503ae" name="com.dyson.mobile.android.interactableec.settings.airQualityTarget.ECAirQualityTargetActivity" screenOrientation="1">
+    <activity theme="0x7f1503ae" name="com.dyson.mobile.android.interactableec.home.help.historical.HistoricalHelpActivity" screenOrientation="1">
+    <activity theme="0x7f1503ae" name="com.dyson.mobile.android.interactableec.home.help.internal.InternalHelpActivity" screenOrientation="1">
+    <activity theme="0x7f1503ae" name="com.dyson.mobile.android.interactableec.home.help.connection.ECConnectionHelpActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.interactableec.scheduling.ECScheduleControlActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.interactableec.aqreport.ECAirQualityReportActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.interactableec.outdoordata.N829ECOutdoorDataDetailActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.interactableec.control.n829oscillation.N829AdvancedOscillationControlActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.interactableec.home.n829.indoordata.history.N829ECIndoorDataHistoryActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.interactableec.home.n829.settingstab.location.N829ECSettingsLocationActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.interactableec.control.n829oscillation.findandfollow.FindAndFollowControlsActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.interactableec.error.ErrorViewHostActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.interactableec.home.n829.machinename.MachineNameChangeActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.interactableec.home.n829.ECNavigationHostActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.onboarding.LightOnboardingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.summary.LightProfileSummaryActivity" screenOrientation="1">
+    <activity theme="0x7f150433" name="com.dyson.mobile.android.light.control.LightModesDialogActivity">
+    <activity theme="0x7f150433" name="com.dyson.mobile.android.light.control.LightControlActivity">
+    <activity theme="0x7f150015" name="com.dyson.mobile.android.light.control.LightCustomModeActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150015" name="com.dyson.mobile.android.light.control.LightModeAnimationActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.location.LightLocationStartActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.location.LightLocationActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.configuration.custombaseline.CustomBaselineActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.configuration.LightConfigurationActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.permission.LightPermissionActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.settings.LightSettingsActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.schedule.LightScheduleActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.schedule.widget.wakeup.brightness.WakeUpBrightnessActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.schedule.widget.wakeup.schedule.singleevent.WakeUpScheduleSingleEventActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.schedule.widget.wakeup.schedule.WakeUpScheduleLandingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.light.schedule.widget.wakeup.schedule.multipleevent.WakeUpScheduleMultipleEventActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.cat9.ui.OralCareActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.nonconnectedmachine.ui.settings.NonConnectedSettingsActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.settings.RobotSettingsActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.history.CleanHistoryActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.mappingandzoning.restrictions.restrictionlist.RestrictionListActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.faults.ui.FaultDetailActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.robot.menu.mappingandzoning.maps.MapManagementActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.mappingandzoning.zones.map.RobotMapReadyActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.mappingandzoning.zones.definition.RobotZoneDefinitionActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.mappingandzoning.zones.labelling.RobotMapLabellingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.mappingandzoning.zones.custom.CustomLabelActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.mappingandzoning.zones.mapname.RobotMapNameOverviewActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.mapping.confirmmap.RobotConfirmMapActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.settings.remove.RemoveRobotProgressActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.settings.remove.moreinfo.RemoveRobotMoreInfoActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.onboarding.RobotOnboardingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.onboarding.OnboardingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.onboarding.steps.confirmmapandzoning.ConfirmMapAndZoningOnboardingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.menu.mappingandzoning.restrictions.ManageRestrictionsActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.faults.ui.useracknowledgement.UserAcknowledgementFaultStepsActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.robot.newsystem.RobotNavigationHostActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.schedule.landing.ScheduleLandingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.schedule.config.time.ScheduleEditEventActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.machine.ui.settings.name.MachineNameActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.machine.ui.name.CustomNameActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.machine.ui.settings.timezone.ChangeTimezoneActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.machine.ui.day0.Day0SoftwareUpdateActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.machine.ui.guide.MachineGuideActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.machine.ui.help.WifiSignalStrengthHelpActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.machine.ui.settings.location.MachineLocationActivity" screenOrientation="1">
+    <activity theme="0x7f1503ae" name="com.dyson.mobile.android.machine.eccommon.external.ExternalHelpActivity" screenOrientation="1">
+    <activity theme="0x7f150336" name="com.dyson.mobile.android.machine.machinecontent.expertcontent.ExpertContentActivity" screenOrientation="1" configChanges="0x480">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.machine.machinecontent.expertcontent.collection.ExpertContentCollectionActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.machine.ui.permissions.DysonPermissionExperienceActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.machine.offlinetroubleshooting.OfflineTroubleshootingActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.machine.machinecontent.productinformation.ProductInformationActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.machine.onboarding.OnboardingActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.machine.ui.settings.timezone.nds.ChangeTimeZoneNdsActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.machine.ui.settings.notifications.nds.NotificationOptionsNdsActivity" screenOrientation="1">
+    <activity theme="0x7f15025e" name="com.dyson.mobile.android.machine.ui.settings.devicesharing.DeviceSharingActivity" screenOrientation="1">
+    <receiver name="com.dyson.mobile.android.connectedhome.listeners.ConnectedHomeLocaleChangedListener" exported="true" intentMatchingFlags="0x2">
+      <intent-filter >
+        <action name="android.intent.action.LOCALE_CHANGED">
+    <activity theme="0x7f150336" name="com.dyson.mobile.android.connectedhome.voicecontrol.VoiceControlActivity" launchMode="2" screenOrientation="1">
+    <activity theme="0x7f150336" name="com.dyson.mobile.android.connectedhome.voicecontrol.tmall.ui.TmallVoiceControlActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectedhome.matter.SmartHomeControlActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectedhome.voicecontrol.newsystem.VoiceControlOptionsNdsActivity" launchMode="2" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.connectedhome.voicecontrol.alexa.ui.consent.AlexaInitiatedAppLinkConsentActivity" screenOrientation="1">
+    <activity name="com.dyson.mobile.android.purchasing.ui.screen.ProductPurchaseActivity" exported="false" launchMode="2" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150016" name="com.dyson.mobile.android.purchasing.ui.screen.payment.paypal.PayPalActivity" exported="true" intentMatchingFlags="0x2">
+      <intent-filter >
+        <action name="android.intent.action.VIEW">
+        <category name="android.intent.category.DEFAULT">
+        <category name="android.intent.category.BROWSABLE">
+        <data scheme="com.dyson.mobile.android.braintree">
+    <service name="com.dyson.mobile.android.notification.provider.fcm.FcmMessagingService" exported="true" intentMatchingFlags="0x2">
+      <intent-filter >
+        <action name="com.google.firebase.MESSAGING_EVENT">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.account.legacy.loginsignup.LoginSignUpActivity" screenOrientation="1" windowSoftInputMode="0x12">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.account.ui.UserLoginActivity" screenOrientation="1" windowSoftInputMode="0x12">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.account.legacy.resetpassword.host.PasswordResetHostActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.account.legacy.unreachableemail.UnreachableEmailActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.usermanagement.profile.QuestionnaireActivity" screenOrientation="1">
+    <activity name="com.dyson.mobile.android.support.forsta.survey.ForstaSurveyActivity" exported="false" windowSoftInputMode="0x10">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.support.ui.contact.networkcompatible.NetworkCompatibleActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.support.wifi.WifiCompatibilityCheckActivity">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.support.chatbot.ChatBotActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.support.ui.contact.ContactDysonActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.support.ui.contact.compose.ErrorCustomerSupportActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.support.aichatbot.AiChatBotActivity" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f150330" name="com.dyson.mobile.android.support.eula.ui.TermsOfUseActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.resources.brightcove.fullscreenhandler.DysonBrightcovePlayerFullscreenActivity" exported="false" configChanges="0x480">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.resources.view.activities.connectivityissue.ConnectivityIssueActivity" screenOrientation="1">
+    <activity theme="0x7f150014" name="com.dyson.mobile.android.resources.webview.WebViewActivity" screenOrientation="1">
+    <provider name="com.dyson.mobile.android.resources.webview.WebViewFileProvider" exported="false" authorities="com.dyson.mobile.android.webviewfileprovider" grantUriPermissions="true">
+      <meta-data name="android.support.FILE_PROVIDER_PATHS" resource="0x7f170006">
+    <meta-data name="com.google.android.gms.version" value="0x7f0b0023">
+    <meta-data name="google_analytics_automatic_screen_reporting_enabled" value="false">
+    <receiver name="com.google.android.gms.analytics.AnalyticsReceiver" enabled="true" exported="false">
+      <intent-filter >
+        <action name="com.google.android.gms.analytics.ANALYTICS_DISPATCH">
+    <service name="com.google.android.gms.analytics.AnalyticsService" enabled="true" exported="false">
+    <activity theme="0x7f1501e9" name="com.paypal.pyplcheckout.ui.feature.home.activities.PYPLHomeActivity" exported="false" taskAffinity="com.pyplcheckout.task" launchMode="1" screenOrientation="1" windowSoftInputMode="0x10">
+    <activity theme="0x7f1501e8" name="com.paypal.pyplcheckout.ui.feature.home.activities.PYPLInitiateCheckoutActivity" exported="true" launchMode="2" screenOrientation="1">
+      <intent-filter autoVerify="true">
+        <data scheme="com.dyson.mobile.android" host="paypalxo">
+        <action name="android.intent.action.VIEW">
+        <category name="android.intent.category.DEFAULT">
+        <category name="android.intent.category.BROWSABLE">
+    <activity theme="0x7f1501e9" name="com.paypal.openid.RedirectUriReceiverActivity" exported="true" excludeFromRecents="true" screenOrientation="1">
+      <intent-filter autoVerify="true">
+        <action name="android.intent.action.VIEW">
+        <category name="android.intent.category.DEFAULT">
+        <category name="android.intent.category.BROWSABLE">
+        <data scheme="com.dyson.mobile.android" host="paypalpay">
+    <activity theme="0x7f1501e9" name="com.paypal.pyplcheckout.ui.feature.threeds.ThreeDS20Activity" exported="false" taskAffinity="com.pyplcheckout.threeds" launchMode="1" screenOrientation="1">
+    <activity name="com.paypal.authcore.authentication.TokenActivity">
+    <activity theme="0x1030010" name="com.paypal.openid.AuthorizationManagementActivity" exported="false" launchMode="2">
+    <provider name="com.salesforce.android.smi.ui.UIFileProvider" exported="false" authorities="com.dyson.mobile.android.com.salesforce.android.smi.ui" grantUriPermissions="true">
+      <meta-data name="android.support.FILE_PROVIDER_PATHS" resource="0x7f170005">
+    <activity theme="0x7f150603" name="com.salesforce.android.smi.ui.MessagingInappActivity" launchMode="2" configChanges="0x480" windowSoftInputMode="0x10">
+    <activity name="com.braintreepayments.api.BraintreeDeepLinkActivity" exported="true" launchMode="2">
+      <intent-filter >
+        <action name="android.intent.action.VIEW">
+        <data scheme="com.dyson.mobile.android.braintree.deeplinkhandler">
+        <category name="android.intent.category.DEFAULT">
+        <category name="android.intent.category.BROWSABLE">
+    <provider name="androidx.startup.InitializationProvider" exported="false" authorities="com.dyson.mobile.android.androidx-startup">
+      <meta-data name="androidx.work.WorkManagerInitializer" value="androidx.startup">
+      <meta-data name="androidx.emoji2.text.EmojiCompatInitializer" value="androidx.startup">
+      <meta-data name="androidx.lifecycle.ProcessLifecycleInitializer" value="androidx.startup">
+      <meta-data name="com.dyson.mobile.shared.ContextProviderInitializer" value="androidx.startup">
+      <meta-data name="androidx.profileinstaller.ProfileInstallerInitializer" value="androidx.startup">
+    <service name="androidx.work.impl.background.systemalarm.SystemAlarmService" enabled="0x7f050002" exported="false" directBootAware="false">
+    <service name="androidx.work.impl.background.systemjob.SystemJobService" permission="android.permission.BIND_JOB_SERVICE" enabled="0x7f050004" exported="true" directBootAware="false">
+    <service name="androidx.work.impl.foreground.SystemForegroundService" enabled="0x7f050003" exported="false" directBootAware="false">
+    <receiver name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver" enabled="true" exported="false" directBootAware="false">
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.intent.action.ACTION_POWER_CONNECTED">
+        <action name="android.intent.action.ACTION_POWER_DISCONNECTED">
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.intent.action.BATTERY_OKAY">
+        <action name="android.intent.action.BATTERY_LOW">
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.intent.action.DEVICE_STORAGE_LOW">
+        <action name="android.intent.action.DEVICE_STORAGE_OK">
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.net.conn.CONNECTIVITY_CHANGE">
+    <receiver name="androidx.work.impl.background.systemalarm.RescheduleReceiver" enabled="false" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="android.intent.action.BOOT_COMPLETED">
+        <action name="android.intent.action.TIME_SET">
+        <action name="android.intent.action.TIMEZONE_CHANGED">
+    <receiver name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver" enabled="0x7f050002" exported="false" directBootAware="false">
+      <intent-filter >
+        <action name="androidx.work.impl.background.systemalarm.UpdateProxies">
+    <receiver name="androidx.work.impl.diagnostics.DiagnosticsReceiver" permission="android.permission.DUMP" enabled="true" exported="true" directBootAware="false">
+      <intent-filter >
+        <action name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS">
+    <service name="androidx.room.MultiInstanceInvalidationService" exported="false" directBootAware="true">
+    <service name="androidx.camera.core.impl.MetadataHolderService" enabled="false" exported="false">
+      <meta-data name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" value="androidx.camera.camera2.Camera2Config$DefaultProvider">
+    <meta-data name="com.bumptech.glide.integration.volley.VolleyGlideModule" value="GlideModule">
+    <activity theme="0x103000f" label="0x7f14177a" name="com.salesforce.marketingcloud.notifications.NotificationOpenActivity" taskAffinity="com.dyson.mobile.android.NotificationOpenActivity" launchMode="3">
+    <activity theme="0x7f1501db" label="0x7f141778" name="com.salesforce.marketingcloud.messages.iam.IamModalActivity">
+    <activity theme="0x7f1501c5" label="0x7f141778" name="com.salesforce.marketingcloud.messages.iam.IamBannerActivity">
+    <activity theme="0x7f1501d3" label="0x7f141778" name="com.salesforce.marketingcloud.messages.iam.IamFullscreenActivity" configChanges="0x480">
+    <activity theme="0x7f1501d3" label="0x7f141778" name="com.salesforce.marketingcloud.messages.iam.IamFullImageFillActivity" configChanges="0x480">
+    <receiver name="com.salesforce.marketingcloud.location.LocationReceiver" exported="false">
+    <receiver name="com.salesforce.marketingcloud.notifications.PushNotificationActionHandler" exported="false">
+      <intent-filter >
+        <action name="com.salesforce.marketingcloud.notifications.CAROUSEL_NEXT">
+        <action name="com.salesforce.marketingcloud.notifications.CAROUSEL_PREVIOUS">
+    <service name="com.salesforce.marketingcloud.MCService" permission="android.permission.BIND_JOB_SERVICE" exported="false">
+    <service name="com.salesforce.marketingcloud.NotificationOpenedService" exported="false">
+    <receiver name="com.salesforce.marketingcloud.MCReceiver" enabled="true" exported="false">
+      <intent-filter >
+        <action name="android.intent.action.BOOT_COMPLETED">
+        <action name="android.intent.action.ACTION_SHUTDOWN">
+        <action name="android.intent.action.MY_PACKAGE_REPLACED">
+        <action name="android.intent.action.TIMEZONE_CHANGED">
+        <action name="com.dyson.mobile.android.com.salesforce.marketingcloud.WAKE_FOR_ALARM">
+    <service name="com.salesforce.marketingcloud.messages.push.MCFirebaseMessagingService" exported="false">
+      <intent-filter priority="-1">
+        <action name="com.google.firebase.MESSAGING_EVENT">
+    <provider name="com.salesforce.marketingcloud.MCInitContentProvider" enabled="true" exported="false" authorities="com.dyson.mobile.android.com.salesforce.marketingcloud.initprovider">
+    <service name="org.altbeacon.beacon.service.BeaconService" foregroundServiceType="0x8">
+    <service name="com.google.android.gms.analytics.AnalyticsJobService" permission="android.permission.BIND_JOB_SERVICE" enabled="true" exported="false">
+    <receiver name="com.google.firebase.iid.FirebaseInstanceIdReceiver" permission="com.google.android.c2dm.permission.SEND" exported="true">
+      <intent-filter >
+        <action name="com.google.android.c2dm.intent.RECEIVE">
+      <meta-data name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" value="true">
+    <service name="com.google.firebase.messaging.FirebaseMessagingService" exported="false" directBootAware="true">
+      <intent-filter priority="-500">
+        <action name="com.google.firebase.MESSAGING_EVENT">
+    <service name="com.google.firebase.components.ComponentDiscoveryService" exported="false" directBootAware="true">
+      <meta-data name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+    <service name="androidx.credentials.playservices.CredentialProviderMetadataHolder" enabled="true" exported="false">
+      <meta-data name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl">
+    <activity theme="0x7f150358" name="androidx.credentials.playservices.controllers.identityauth.HiddenActivity" enabled="true" exported="false" configChanges="0x5a0" fitsSystemWindows="true">
+    <activity theme="0x7f150358" name="androidx.credentials.playservices.controllers.identitycredentials.IdentityCredentialApiHiddenActivity" enabled="true" exported="false" configChanges="0x5a0" fitsSystemWindows="true">
+    <activity theme="0x1030010" name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" exported="false" excludeFromRecents="true">
+    <service name="com.google.android.gms.auth.api.signin.RevocationBoundService" permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" exported="true" visibleToInstantApps="true">
+    <service name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService" exported="false" directBootAware="true">
+      <meta-data name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+      <meta-data name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" value="com.google.firebase.components.ComponentRegistrar">
+    <provider name="com.google.mlkit.common.internal.MlKitInitProvider" exported="false" authorities="com.dyson.mobile.android.mlkitinitprovider" initOrder="99">
+    <receiver name="com.google.android.gms.measurement.AppMeasurementReceiver" enabled="true" exported="false">
+    <service name="com.google.android.gms.measurement.AppMeasurementService" enabled="true" exported="false">
+    <service name="com.google.android.gms.measurement.AppMeasurementJobService" permission="android.permission.BIND_JOB_SERVICE" enabled="true" exported="false">
+    <activity theme="0x1030010" name="com.google.android.gms.common.api.GoogleApiActivity" exported="false">
+    <provider name="com.salesforce.marketingcloud.sfmcsdk.SFMCSdkInitContentProvider" enabled="true" exported="false" authorities="com.dyson.mobile.android.com.salesforce.marketingcloud.sfmcsdk.initprovider">
+    <receiver name="com.salesforce.marketingcloud.sfmcsdk.SFMCSdkReceiver" enabled="true" exported="false">
+      <intent-filter >
+        <action name="android.intent.action.MY_PACKAGE_REPLACED">
+    <service name="com.salesforce.marketingcloud.sfmcsdk.SFMCSdkJobIntentService" permission="android.permission.BIND_JOB_SERVICE" exported="false">
+    <service name="com.google.firebase.sessions.SessionLifecycleService" enabled="false" exported="false">
+    <provider name="com.google.firebase.provider.FirebaseInitProvider" exported="false" authorities="com.dyson.mobile.android.firebaseinitprovider" initOrder="100" directBootAware="true">
+    <activity name="androidx.compose.ui.tooling.PreviewActivity" exported="true">
+    <uses-library name="android.ext.adservices" required="false">
+    <activity name="com.brightcove.player.captioning.BrightcoveCaptionPropertiesActivity">
+    <uses-library name="androidx.window.extensions" required="false">
+    <uses-library name="androidx.window.sidecar" required="false">
+    <provider name="com.squareup.picasso.PicassoProvider" exported="false" authorities="com.dyson.mobile.android.com.squareup.picasso">
+    <service name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" exported="false">
+      <meta-data name="backend:com.google.android.datatransport.cct.CctBackendFactory" value="cct">
+    <receiver name="androidx.profileinstaller.ProfileInstallReceiver" permission="android.permission.DUMP" enabled="true" exported="true" directBootAware="false">
+      <intent-filter >
+        <action name="androidx.profileinstaller.action.INSTALL_PROFILE">
+      <intent-filter >
+        <action name="androidx.profileinstaller.action.SKIP_FILE">
+      <intent-filter >
+        <action name="androidx.profileinstaller.action.SAVE_PROFILE">
+      <intent-filter >
+        <action name="androidx.profileinstaller.action.BENCHMARK_OPERATION">
+    <service name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" permission="android.permission.BIND_JOB_SERVICE" exported="false">
+    <receiver name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" exported="false">
+    <provider name="com.cardinalcommerce.a.setOutlineSpotShadowColor" enabled="true" exported="false" authorities="com.dyson.mobile.android.CCInitProvider">
+    <activity theme="0x7f15015a" name="com.cardinalcommerce.shared.cs.userinterfaces.ChallengeHTMLView" exported="false">
+    <activity theme="0x7f15015a" name="com.cardinalcommerce.shared.cs.userinterfaces.ChallengeNativeView" exported="false" windowSoftInputMode="0x13">
+    <meta-data name="com.android.vending.splits.required" value="true">
+    <meta-data name="com.android.stamp.source" value="https://play.google.com/store">
+    <meta-data name="com.android.stamp.type" value="STAMP_TYPE_DISTRIBUTION_APK">
+    <meta-data name="com.android.vending.splits" resource="0x7f170007">
+    <meta-data name="com.android.vending.derived.apk.id" value="2">

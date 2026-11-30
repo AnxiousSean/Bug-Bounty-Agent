@@ -1,0 +1,7 @@
+{
+    "domain":"https://appapi.cp.dyson.ru",
+    "supportDomain":"https://linkapp-api.dyson.com",
+    "websiteDomain":"https://www.dyson.com",
+    "leapApiDomain":"https://linkapp-api.dyson.com",
+    "resolveDomain":"https://resolvecontent.cp.dyson.com"
+}

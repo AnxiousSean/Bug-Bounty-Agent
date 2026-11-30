@@ -1,0 +1,9 @@
+{
+    "remoteConfigFileURL":"$token_domain$/v1/remoteconfig?appVersion=%s&locale=%s&contentHashId=%s",
+    "dependencies": [
+        {
+            "fileName": "domainConfig.json",
+            "directoryName": "domains"
+        }
+    ]
+}

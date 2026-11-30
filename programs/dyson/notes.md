@@ -54,6 +54,27 @@ _Updated: 2026-11-30 (initial recon)_
 ### GitHub leaks (separate in-scope asset class)
 - Search GitHub for leaked Dyson creds / internal hostnames / API keys referencing cp.dyson.com etc.
 
+## APK static analysis — DONE (see recon/apk-static-analysis.md)
+- MyDyson v6.4.26460, native Kotlin/Java, config-driven. SHA256 32aad40b...15be8bc.
+- Confirmed prod base URLs: appapi.cp.dyson.com (main API), api.dyson.com (leap),
+  resolvecontent.cp.dyson.com (resolver), linkapp-api.dyson.com (support).
+- 75 resolved API routes -> recon/apk-endpoints-resolved.txt. Raw configs -> recon/apk-config/.
+- OAuth/OIDC at auth.cp.dyson.com (/connect/authorize, /oauth2redirect) + Alexa link callback.
+- Auth API: /v3/userregistration/{authenticate,register,mobile/verify,email/auth},
+  /v1/userregistration/{passwordreset,ownership}.
+- IDOR goldmine: nearly all data routes are /devices/{serial}/... incl. robot clean-maps
+  (/v1/mapvisualizer/devices/%s/map/%s = home floor plan). Serial space is structured (model prefix).
+- No hardcoded secrets in DEX. Owner-scoped checks exist in UI strings (confirm API enforces them).
+- Blocked: DEX decompile (harness blocked downloaded-jar execution) -> need user OK on a tool, or
+  confirm $plugin_domain$ + ownership logic via live request later.
+
+## Top-5 things for user's Burp (clean IP), in order
+1. auth.cp.dyson.com /connect/authorize — redirect_uri validation + PKCE enforcement (ATO).
+2. IDOR read: GET /v1/mapvisualizer/devices/{serial}/map/{mapId} across 2 owned accounts (mass PII).
+3. /v1/userregistration/ownership — device claim-by-serial without possession (device takeover).
+4. /v1/userregistration/mobile/verify — OTP attempt-limit / brute force.
+5. resolvecontent.cp.dyson.com + /v1/environment/location/search?text= — SSRF.
+
 ## Open decisions / asks to user
 1. How are live requests sent? (user's Burp w/ residential IP + auth session, or a clean-IP box I drive?)
 2. OK to pull Dyson Link Android APK (`com.dyson.mobile.android`) for static analysis? (no live traffic to Dyson)

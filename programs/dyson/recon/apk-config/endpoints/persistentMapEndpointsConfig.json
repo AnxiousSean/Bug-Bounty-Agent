@@ -1,0 +1,16 @@
+{
+  "baseURL": "$token_domain$/v1/app",
+  "metadataPath": "persistent-map-metadata",
+  "mapPath": "persistent-maps",
+  "recommendedCleansPath": "recommended-cleans",
+  "restrictionDefinitionsPath": "restrictions-definitions",
+  "zonesDefinitionsPath": "zones-definitions",
+  "zonePowerPath": "zones-definitions/%s/zones/%s/power-mode",
+  "zoneBehavioursPath": "%s/zones/%s/zone-behaviours",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

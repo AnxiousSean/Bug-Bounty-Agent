@@ -1,0 +1,21 @@
+{
+  "paymentOptionsURL": "$token_domain$/v1/purchasing/paymentoptions?market=%s",
+  "relatedProductsURL": "$token_domain$/v1/purchasing/relatedproducts?serial=%s&market=%s&type=%s",
+  "productDetailsURL": "$token_domain$/v1/purchasing/productdetails/%s?market=%s",
+  "finishedGoodsProductCatalogURL": "$token_domain$/v1/finishedgoods/catalog?market=%s",
+  "finishedGoodsProductDetailsURL": "$token_domain$/v1/finishedgoods/details/%s?market=%s",
+  "createCartURL": "$token_domain$/v1/purchasing/cart/create?market=%s",
+  "updateCartURL": "$token_domain$/v1/purchasing/cart/%s/update?market=%s",
+  "deleteCartURL": "$token_domain$/v1/purchasing/cart/%s/delete?market=%s",
+  "paypalTokenURL": "$token_domain$/v1/purchasing/paypal/token?market=%s",
+  "paypalAuthoriseURL": "$token_domain$/v1/purchasing/cart/%s/paypal/authorise?market=%s",
+  "addressSearchURL": "$token_domain$/v1/address-search/search?query=%s&market=%s&take=%s",
+  "addressFormatURL": "$token_domain$/v1/address-search/format?id=%s&market=%s",
+  "purchaseLinkURL": "$token_domain$/v1/purchaseoptions?serial=%s&market=%s&language=%s&purchaseType=%s&campaignSource=%s",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

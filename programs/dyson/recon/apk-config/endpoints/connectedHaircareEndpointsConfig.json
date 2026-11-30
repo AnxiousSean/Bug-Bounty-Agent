@@ -1,0 +1,10 @@
+{
+  "lastUploadedLogRecordIDsURL": "$token_domain$/v1/haircare/telemetry/%s/logs",
+  "timesyncLogsURL": "$token_domain$/v1/haircare/telemetry/%s/timesync",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}

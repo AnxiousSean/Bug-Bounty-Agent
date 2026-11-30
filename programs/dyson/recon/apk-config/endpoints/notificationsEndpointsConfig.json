@@ -1,0 +1,10 @@
+{
+  "setPushTokenURL": "$plugin_domain$/v1/notifier/applications",
+  "updatePushTokenURL": "$plugin_domain$/v1/notifier/applications/%s",
+  "dependencies": [
+    {
+      "fileName": "domainConfig.json",
+      "directoryName": "domains"
+    }
+  ]
+}
