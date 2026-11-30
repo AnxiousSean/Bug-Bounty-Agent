@@ -79,3 +79,16 @@ _Updated: 2026-11-30 (initial recon)_
 1. How are live requests sent? (user's Burp w/ residential IP + auth session, or a clean-IP box I drive?)
 2. OK to pull Dyson Link Android APK (`com.dyson.mobile.android`) for static analysis? (no live traffic to Dyson)
 3. Provide 2 user-owned accounts for IDOR/cross-user testing when we reach that stage.
+
+## Web vs app auth split (2026-11-30, from live capture)
+- WEB login (www.dyson.com) uses a SEPARATE SSO stack, NOT the app's IdentityServer:
+  POST https://api.dyson.com/apiman-gateway/dyson/sso-authentication/1.0/<market>/authenticateSSOUser
+  (api.dyson.com = IN SCOPE). apiman-gateway => enumerable /apiman-gateway/dyson/<service>/<version>/...
+  Known services so far: sso-authentication/1.0, machines/1.0 (from APK productCodeURL).
+- CORS on that endpoint is origin-scoped to https://www.dyson.com (+credentials) => NOT a CORS bug.
+- Web session cookie domain: .prd.leap.dyson.cloud (Dyson cloud infra; *.dyson.cloud not explicitly
+  listed -> Other Dyson Assets catch-all). Also __cf_bm (Cloudflare bot mgmt) on dyson.com.
+- CONSEQUENCE: OAuth redirect_uri test (auth.cp.dyson.com/connect/authorize) is APP-ONLY; needs the
+  app's server-issued client_id -> requires proxying the MyDyson app. Web won't reach that IdP.
+- NEW lead: web account-auth + the leap apiman-gateway on api.dyson.com are fully browser-capturable
+  (no app/pinning) -> good IDOR/auth/mass-PII hunting ground without robots.
