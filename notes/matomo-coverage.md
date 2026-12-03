@@ -49,9 +49,37 @@ Theoretical/no working exploit; info disclosure within own authz scope; analytic
 tracker; brute force/DoS; CLI; superuser posting JS; blind SSRF; code not in final releases.
 Policy: one InnoCraft cloud trial max; don't trigger email-sending features on live.
 
-## Not yet reviewed
-- Controller actions (`plugins/*/Controller.php`, module=X&action=Y) — separate surface from API
-- New attack surface in 6.0.0 vs 5.14.3 (released, less-reviewed)
+## New in 6.0.0 vs 5.14.3 (2026-12-03) — CLEAN so far
+41 new PHP files, new public API/controller methods diffed.
+- `ArtifactsHttpAuthTrait`: console-only (CLI out of scope).
+- Marketplace trial unsubscribe: HMAC(salt) + hash_equals + nonce on confirm.
+- New controller actions (SitesManager getSiteEmptyState/getTrackingMethodsForSite/dismissNoDataMessage,
+  Goals hasConversions, Dashboard getAllDashboards, CoreHome markNotificationAsRead): all checked.
+  MobileMessaging getCredentialFields unauthenticated but returns static field defs (public code).
+- Marketplace install/update + new PluginInstallResults: superuser + password re-verify + nonce; session-scoped token.
+
+### Token access levels (NEW in 6.0.0 — best remaining lead, static pass clean)
+`createAppSpecificTokenAuth(..., accessLevel)` -> `user_token_auth.access_level`; `Login\Auth` puts it in
+AuthResult context; `core/Access.php` clamps roles/capabilities/superuser in memory.
+- Issuing: API + Controller both call `UsersManager::checkTokenScopeOfRequestAllowsIssuing` (null=unscoped
+  ranks as superuser) and require the account password.
+- Token -> session upgrade: sessions only created for anonymous (FrontController), password login, password
+  change. SessionAuth results are unscoped but cannot be minted from a token.
+- Raw DB role reads (`getSitesAccessFromUser`, `superuser_access`): default-report fallback, superuser-only
+  settings, user listing — no authz decisions for the current request.
+- NEXT: dynamic test in lab — scoped (view) token of a superuser/admin replayed against every
+  admin/write/superuser API method; any success = privilege escalation.
+
+## Controller actions (2026-12-03) — CLEAN
+`tools/ctrl_access_map.php`: 262 actions, 93 with no inline check; triaged high-value ones:
+- CoreUpdater oneClickUpdate (superuser+nonce), oneClickUpdatePartTwo (Option nonce+TTL),
+  oneClickResults (unauth, but safe_unserialize + autoescaped twig -> text injection only, excluded),
+  runUpdaterAndExit (unauth by design, only when DB updates pending).
+- CorePluginsAdmin activate/uninstall (superuser+nonce); deactivate `i_am_super_user` = instance salt
+  (documented troubleshooting; non-constant-time compare is theoretical).
+- Installation: every step calls checkPiwikIsNotInstalled.
+- Widgetize iframe: blocks API/Widgetize/CoreHome.index, limited-token check, inner action checks.
+
 - `core/DataAccess/LogQueryBuilder*` internals (low priority)
 - Innocraft premium plugins (need license)
 - Tracker — deprioritised (analytics pollution excluded)
