@@ -1,0 +1,36 @@
+# Matomo bug-bounty lab — LOCAL ONLY. Ports bind to 127.0.0.1 so nothing is exposed to your network.
+# Matches the official image version (6.0.0) = builds.matomo.org/latest.zip at time of writing.
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: rootpw-lab-only
+      MARIADB_DATABASE: matomo
+      MARIADB_USER: matomo
+      MARIADB_PASSWORD: matomo-lab-only
+    # General query log = every SQL statement Matomo runs. Watch it while you send requests:
+    #   docker compose exec db tail -f /var/lib/mysql/general.log
+    command: --max-allowed-packet=64MB --general-log=1 --general-log-file=/var/lib/mysql/general.log
+    volumes:
+      - db:/var/lib/mysql
+
+  app:
+    image: matomo:6.0.0-apache
+    restart: unless-stopped
+    depends_on: [db]
+    environment:
+      MATOMO_DATABASE_HOST: db
+      MATOMO_DATABASE_ADAPTER: mysql
+      MATOMO_DATABASE_TABLES_PREFIX: matomo_
+      MATOMO_DATABASE_USERNAME: matomo
+      MATOMO_DATABASE_PASSWORD: matomo-lab-only
+      MATOMO_DATABASE_DBNAME: matomo
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - matomo:/var/www/html
+
+volumes:
+  db:
+  matomo:
