@@ -100,7 +100,7 @@ The H1 CIA requirements are low on the wildcard web assets and high on the Gramm
 
 ## Leads (unconfirmed)
 - **casa-bonita (prodsec internal API)** `prod-casa-bonita-gp.prod-prodsec.grammarlyaws.com` (+ `qa-…qa-prodsec`): FastAPI app, "Telemetry API" behind AI security-review agents (wintermute/colin/legba/armitage/case). Public `/openapi.json` (93 ops), `/docs`, `/auth/config` (Okta client id). The UI is gated client-side only, but the **API enforces auth** (`GET /events/types` → 401). Only `/*/health` is unauthenticated. The spec alone is info disclosure (not reportable).
-  - Possible next test: whether the Bearer path verifies the Okta JWT properly (signature/alg/iss/aud). This would use a forged token on read-only GETs only, and **needs a go-ahead** (see chat).
 ## Findings (confirmed)
 
 ## Dead ends (don't retry)
+- **casa-bonita JWT forgery** (2026-12-12, prod + QA, read-only `GET /events/types`, log `logs/casa-bonita_jwt_tests.jsonl`). Tested garbage, `alg=none`/`None`/`NONE`, HS256 with an empty key or the client_id, RS256 with no or bogus signature, and a real `kid` from both Okta JWKS (org + `default`) with none, HS256 key confusion (SPKI/PKCS1 PEM, with and without trailing newline) and bogus RS256. **All 401.** The API trusts only the `default` authorization server's JWKS, allows only RS256, and verifies signatures. The only remaining path needs a real employee Okta token, so it is not reachable for us.
