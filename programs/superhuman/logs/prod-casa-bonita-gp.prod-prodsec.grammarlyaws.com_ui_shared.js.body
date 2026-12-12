@@ -1,0 +1,158 @@
+/* Shared utilities for Casa Bonita Telemetry pages */
+
+// ── Auth helpers ─────────────────────────────────────────────────────────────
+
+/** Returns the API base URL — uses session override (set by index.html) or same origin. */
+function getApiBase() {
+  return sessionStorage.getItem('cbgp-api-base') || window.location.origin;
+}
+
+/** Parses the JWT payload without verifying the signature (client-side expiry check only). */
+function _parseJwtPayload(token) {
+  try {
+    return JSON.parse(atob(token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));
+  } catch { return null; }
+}
+
+/** Returns true if the stored Okta token exists and has not expired. */
+function hasAuth() {
+  const token = localStorage.getItem('cbgp-okta-token');
+  if (!token) return false;
+  const payload = _parseJwtPayload(token);
+  if (!payload || !payload.exp) return false;
+  return payload.exp * 1000 > Date.now();
+}
+
+/** Returns auth headers using the stored Okta Bearer token. */
+function getAuthHeaders() {
+  const token = localStorage.getItem('cbgp-okta-token');
+  return token ? { 'Authorization': 'Bearer ' + token } : {};
+}
+
+/**
+ * Checks auth and redirects to login if missing or expired.
+ * Uses window.top so it works correctly inside iframes.
+ */
+function requireAuth() {
+  if (!hasAuth()) {
+    localStorage.removeItem('cbgp-okta-token');
+    localStorage.removeItem('cbgp-okta-user');
+    window.top.location.replace('/auth/callback');
+    return false;
+  }
+  return true;
+}
+
+/** Returns the stored Okta user object (or null). */
+function getOktaUser() {
+  try { return JSON.parse(localStorage.getItem('cbgp-okta-user') || 'null'); } catch { return null; }
+}
+
+/** Clears the Okta session and redirects to the login page. */
+function logoutOkta() {
+  localStorage.removeItem('cbgp-okta-token');
+  localStorage.removeItem('cbgp-okta-user');
+  window.location.href = '/ui/login.html';
+}
+
+// ── End auth helpers ──────────────────────────────────────────────────────────
+
+function toast(msg, type = '') {
+  const el = document.createElement('div');
+  el.className = `toast ${type}`;
+  el.textContent = msg;
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 3000);
+}
+
+function escHtml(s) {
+  return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function escAttr(s) { return String(s).replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+
+// Stable finding identity for the learning loop (items 2.2/2.4). MUST stay byte-identical
+// to _fingerprint() in modeler/.claude/send-findings.sh: a slug of (category + title) ONLY —
+// Evidence is deliberately excluded so a one-or-two-word quote diff can't change identity.
+// The Reviews UI prefers the stored data.fingerprint and only falls back to this for
+// findings emitted before item 2.2 shipped.
+function _fpNorm(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+function findingFingerprint(title, category) {
+  const c = _fpNorm(category).slice(0, 40).replace(/-+$/, '');
+  const t = _fpNorm(title).slice(0, 80).replace(/-+$/, '');
+  return c + '::' + t;
+}
+
+// HTML-escape, then turn http(s) URLs and bare Jira SV-1234 keys into clickable
+// links. Returns HTML — assign to innerHTML, not textContent.
+function linkify(raw) {
+  let out = escHtml(raw);
+  out = out.replace(/https?:\/\/[^\s<>"]+/g,
+    u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+  // Bare SV-1234 keys not already part of a URL (preceded by /, ", or >).
+  out = out.replace(/(^|[^\/">])(SV-\d+)\b/g,
+    (m, pre, key) => `${pre}<a href="https://grammarly.atlassian.net/browse/${key}" target="_blank" rel="noopener">${key}</a>`);
+  return out;
+}
+
+function formatTs(ts) {
+  if (!ts) return '—';
+  try { const d = new Date(ts); return isNaN(d) ? ts : d.toLocaleString(); } catch { return ts; }
+}
+
+function formatDuration(ms) {
+  if (ms < 1000) return `${ms}ms`;
+  if (ms < 60000) return `${(ms / 1000).toFixed(1)}s`;
+  const m = Math.floor(ms / 60000);
+  const s = Math.round((ms % 60000) / 1000);
+  return s > 0 ? `${m}m ${s}s` : `${m}m`;
+}
+
+// ── Run-page polling (reviews.html, agent-scans.html) ─────────────────────────
+// One open, live run's detail is polled every DETAIL_POLL_MIN_MS; while nothing changes the gap
+// doubles up to DETAIL_POLL_MAX_MS, and a change brings it back. A hidden tab is not polled: it
+// polls once as soon as it is shown again. The page stops the poller once the run is final.
+const DETAIL_POLL_MIN_MS = 5000;
+const DETAIL_POLL_MAX_MS = 30000;
+
+function nextPollDelay(delay, changed) {
+  if (changed) return DETAIL_POLL_MIN_MS;
+  return Math.min(Math.max(delay, DETAIL_POLL_MIN_MS) * 2, DETAIL_POLL_MAX_MS);
+}
+
+// tick(): one poll; resolves to a value that changes when the run's data changed.
+function makeDetailPoller(tick) {
+  let active = false, paused = false, timer = null, delay = DETAIL_POLL_MIN_MS, gen = 0, last;
+  const schedule = () => { timer = setTimeout(poll, delay); };
+  async function poll() {
+    timer = null;
+    if (!active) return;
+    if (document.visibilityState === 'hidden') { paused = true; return; }
+    const mine = gen;
+    let sig = last;
+    try { sig = await tick(); } catch (_) { /* a failed poll counts as "no change" */ }
+    if (!active || mine !== gen) return;      // stopped, or restarted for another run, meanwhile
+    delay = nextPollDelay(delay, sig !== last);
+    last = sig;
+    schedule();
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'hidden' && active && paused) {
+      paused = false;
+      delay = DETAIL_POLL_MIN_MS;
+      poll();
+    }
+  });
+  return {
+    start() {
+      if (active) return;
+      active = true; paused = false; gen++; delay = DETAIL_POLL_MIN_MS; last = undefined;
+      schedule();
+    },
+    stop() {
+      active = false; paused = false; gen++;
+      if (timer) { clearTimeout(timer); timer = null; }
+    },
+    isActive() { return active; },
+  };
+}

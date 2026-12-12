@@ -1,0 +1,10 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+date: Sat, 12 Dec 2026 05:50:46 GMT
+content-type: text/javascript; charset=utf-8
+content-length: 6264
+server: uvicorn
+etag: "aac75ff589724c3a"
+cache-control: no-cache
+

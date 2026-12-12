@@ -6,3 +6,7 @@
 **/*.har
 **/auth/
 **/raw/
+
+# Raw CT dumps (regenerable, large)
+programs/*/recon/crt_*.json
+programs/*/recon/cs_*.json

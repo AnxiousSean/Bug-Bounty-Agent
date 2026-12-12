@@ -78,16 +78,29 @@ The H1 CIA requirements are low on the wildcard web assets and high on the Gramm
 ## Accounts we own (no credentials here)
 - (none yet)
 
-## Recon status
-- [ ] Asset mapping (subdomain enum across 6 roots)
-- [ ] Third-party SaaS filtering of wildcard subdomains
-- [ ] Live-host probing
-- [ ] JS bundle mining (priority: mail.superhuman.com, coda.io, app.grammarly.com, gateway/id/settings.superhuman.com)
+## Recon status (2026-12-12)
+- [x] Asset mapping: 1,848 names from CT logs (crt.sh + certspotter) → `recon/subdomains_ct.txt`
+- [x] DNS via DoH → `recon/dns.json` (scope tag per host). 545 resolve in scope: 360 public IP (`recon/live_inscope.txt`), 185 private IP only (`recon/private_ip_hosts.txt`, which also serve as SSRF target names).
+- [x] Third-party SaaS filter by CNAME (WorkOS, Pardot, Discourse, Zendesk, Marketo, Skilljar, Frontify, Flippingbook, Outreach, Headway, GreatQuestion, Anecdotes) marked `OOS:third-party-saas` in `dns.json`.
+  - `auth.superhuman.com`, `admin.auth.superhuman.com` and `mcp.auth.mail.superhuman.com` are **WorkOS**: test only how Superhuman *uses* them, never WorkOS itself.
+  - `authorship.grammarly.com` and `blackboard.*` are marked OOS (Authorship/blackboard exclusion).
+- [x] HTTP probe (1 GET per host, concurrency 4) → `recon/http_probe.jsonl`. 117 hosts had no HTTPS listener (proxy 502 on CONNECT).
+- [ ] JS bundle mining
 - [ ] Content discovery
-- [ ] Auth/session mapping (Superhuman ID ↔ Grammarly ↔ Coda account linkage looks like a promising ATO surface)
+- [ ] Auth/session mapping
+
+### Notable hosts
+- **Grammarly app/auth:** `app.grammarly.com`, `auth.grammarly.com`, `capi.grammarly.com` (WS), `capi-restricted.*`, `api.billing.grammarly.com`, `api.payments.grammarly.com`, `subscription.grammarly.com` (401), `redirect.grammarly.com`, `account.grammarly.com`
+- **Superhuman:** `mail.superhuman.com`, `id.superhuman.com` → `superhuman.com/v1/mediator/initiate`, `settings.superhuman.com`, `billing.mail.superhuman.com`, `go.superhuman.com`, `notetaker.superhuman.com`, `api.superhuman.com`, `capi.superhuman.com`, `sso.superhuman.com` (nginx; Okta-style `/app/UserHome`, to be identified), `metabase.admin.superhuman.com` (behind Google OAuth, even on `/api/*`)
+- **Coda:** `coda.io`, `staging.coda.io`, `head.coda.io`, `acme.coda.io`, `palantir.coda.io` (enterprise-tenant hosts), `apple.coda.io` → `/signin/sso`, `adhoc.coda.io` (openresty, empty)
+- **Internal SPAs served from public S3 or CloudFront without auth** (JS-mining targets): `account-internal.grammarly.io`, `smith.pplane.grammarly.io` ("Smith pipeline"), `snapshots.grammarly.io`, `faculty.superhuman.com`, `lti-integration.grammarly.com`, `business-tour.grammarly.com`, `samples(-test).extension.grammarlyaws.com`
+- **Internal tools behind Okta:** `gram-gpt.grammarly.io`, `nx.*`, `onsite.grammarly.io`, `prod-wdautomation.grammarlyaws.com`, `webapp.aspect-workflows.grammarly.io`
+- `opsb.prod-ei-automations.grammarlyaws.com`: self-hosted **1Password SCIM bridge** UI (a third-party product, so its bugs are OOS; only Grammarly misconfiguration would count)
+- `designsystem.grammarly.io` → redirects to `superhuman-origin.io`, which is **not in scope; do not touch**
 
 ## Leads (unconfirmed)
-
+- **casa-bonita (prodsec internal API)** `prod-casa-bonita-gp.prod-prodsec.grammarlyaws.com` (+ `qa-…qa-prodsec`): FastAPI app, "Telemetry API" behind AI security-review agents (wintermute/colin/legba/armitage/case). Public `/openapi.json` (93 ops), `/docs`, `/auth/config` (Okta client id). The UI is gated client-side only, but the **API enforces auth** (`GET /events/types` → 401). Only `/*/health` is unauthenticated. The spec alone is info disclosure (not reportable).
+  - Possible next test: whether the Bearer path verifies the Okta JWT properly (signature/alg/iss/aud). This would use a forged token on read-only GETs only, and **needs a go-ahead** (see chat).
 ## Findings (confirmed)
 
 ## Dead ends (don't retry)
