@@ -10,3 +10,4 @@
 # Raw CT dumps (regenerable, large)
 programs/*/recon/crt_*.json
 programs/*/recon/cs_*.json
+programs/*/recon/js/

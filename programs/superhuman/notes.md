@@ -85,7 +85,7 @@ The H1 CIA requirements are low on the wildcard web assets and high on the Gramm
   - `auth.superhuman.com`, `admin.auth.superhuman.com` and `mcp.auth.mail.superhuman.com` are **WorkOS**: test only how Superhuman *uses* them, never WorkOS itself.
   - `authorship.grammarly.com` and `blackboard.*` are marked OOS (Authorship/blackboard exclusion).
 - [x] HTTP probe (1 GET per host, concurrency 4) → `recon/http_probe.jsonl`. 117 hosts had no HTTPS listener (proxy 502 on CONNECT).
-- [ ] JS bundle mining
+- [~] JS bundle mining: done for account-internal, smith.pplane, snapshots, faculty, settings.superhuman, mail.superhuman (loader only), go.superhuman and billing.mail (has **public source maps**). Routes are in `recon/js_routes.md`; bundles go to `recon/js/` (gitignored, re-fetch with `jsmine.py`). No secrets found; only a Stripe `pk_live` key, which is public by design. Still to do: app.grammarly.com editor, the full mail.superhuman.com app, coda.io.
 - [ ] Content discovery
 - [ ] Auth/session mapping
 
@@ -100,6 +100,10 @@ The H1 CIA requirements are low on the wildcard web assets and high on the Gramm
 
 ## Leads (unconfirmed)
 - **casa-bonita (prodsec internal API)** `prod-casa-bonita-gp.prod-prodsec.grammarlyaws.com` (+ `qa-…qa-prodsec`): FastAPI app, "Telemetry API" behind AI security-review agents (wintermute/colin/legba/armitage/case). Public `/openapi.json` (93 ops), `/docs`, `/auth/config` (Okta client id). The UI is gated client-side only, but the **API enforces auth** (`GET /events/types` → 401). Only `/*/health` is unauthenticated. The spec alone is info disclosure (not reportable).
+- **Superhuman Go `POST /internalAppApi/packs/discoverMcpOAuth`** (on `Xn.codaApiUrl`, a coda.io backend). It takes a user-supplied MCP server URL, and the server fetches it to discover OAuth metadata (`discoveredOAuth.registrationEndpoint` comes back to the client). **Strong SSRF candidate** with a partial read reflected in the response. Related: `createMcpAgent`, `mcpAppCallTool`, `mcpAppReadResource`, `executeAgentPreview`. **Needs an authenticated Go account.** Plan: point it at a URL we control (needs an out-of-band listener), then at internal names (`recon/private_ip_hosts.txt`), then `169.254.169.254`. Stop at a non-secret proof (e.g. `instance-id`) and never read credentials. Note the separate `/api/oembedResolve` Iframely SSRF is excluded; this one isn't.
+- **settings.superhuman.com admin API**: `/v2/organizations/{organizationId}/users/{userId}/settings`, `/groups/{groupId}/settings`, `/agents/{agentId}/settings` and `/admin/provisioning`. Cross-org IDOR candidate; **needs two orgs we own**.
+- **irbis.grammarly.com `/api/greenhouse/call/v1/applications/`**: a proxy to Greenhouse (the path matches the **Harvest** API, which lists all applicants). Every GET/HEAD/OPTIONS and normalization variant (`//`, case, `%61`, `/./`, `..`, `;`) got an **ALB 403** (`logs/irbis_greenhouse.log`). Other `/api/*` paths reach the app, so the block is deliberate. Untested: POST, the method the bundle uses. That is a write and needs a go-ahead.
+
 ## Findings (confirmed)
 
 ## Dead ends (don't retry)
