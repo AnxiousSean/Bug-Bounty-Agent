@@ -1,0 +1,58 @@
+identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at
+*.grammarly.io,WILDCARD,"",true,true,low,low,low,critical,,2017-09-15 17:16:53 UTC,2024-09-05 13:21:24 UTC
+Grammarly Browser Extensions,OTHER,"The extension is available in the extension/add-on store of the respective browser: 
+* [Chrome](https://chrome.google.com/webstore/detail/grammarly-for-chrome/kbfnbcaeplbcioakkpcpgfkobkghlhen?hl=en) 
+* [Firefox](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
+* [Edge](https://microsoftedge.microsoft.com/addons/detail/grammarly-ai-writing-and/cnlefmmeadmemmdciolhbnfeacpdfbkd)
+* [Safari](https://apps.apple.com/us/app/grammarly-for-safari/id1462114288)
+
+**Browser Extension vulnerabilities will not be distinguished. For example, if a vulnerability exists in the Chrome and Safari extensions, we will consider it the same vulnerability and will only award one bounty.**",true,true,not_defined,not_defined,not_defined,critical,,2017-11-15 15:36:08 UTC,2025-11-20 12:11:41 UTC
+*.grammarlyaws.com,WILDCARD,"",true,true,low,low,low,critical,,2018-03-05 18:21:53 UTC,2025-11-21 11:26:12 UTC
+com.grammarly.keyboard,APPLE_STORE_APP_ID,[Grammarly for iOS](https://www.grammarly.com/mobile/ios),true,true,high,high,high,critical,,2018-03-22 19:09:59 UTC,2025-11-20 12:20:11 UTC
+com.grammarly.android.keyboard,GOOGLE_PLAY_APP_ID,"[Grammarly for Android](https://www.grammarly.com/mobile/android).
+
+Vulnerabilities with PoC may qualify for additional bounty via [Google Play Security Rewards Program](https://hackerone.com/googleplay). See [Vulnerability Criteria](https://hackerone.com/googleplay) for details.",true,true,high,high,high,critical,,2018-03-22 19:11:40 UTC,2025-11-20 12:22:21 UTC
+Third party external services,OTHER,"- `send.grammarly.com`
+- `calendar.grammarly.com`
+- `support.grammarly.com`
+- `status.grammarly.com`
+- `brand.grammarly.com`
+- `partners.grammarly.com`
+- `events.grammarly.com`
+- `hello.superhuman.com`
+- `events.superhuman.com`
+- `engage.superhuman.com`
+- `help.superhuman.com`
+- Issues on Authorship/blackboard service
+
+Any submissions on these domains and their subdomains are out of scope for the bounty. This includes any SaaS that is not controlled by Superhuman, even if it is not mentioned here.",false,false,,,,none,,2019-10-09 01:36:01 UTC,2026-11-05 17:21:29 UTC
+Grammarly Desktop for Windows,DOWNLOADABLE_EXECUTABLES,https://download-windows.grammarly.com/GrammarlyInstaller.exe,true,true,,high,,critical,C#,2021-02-11 15:56:58 UTC,2021-11-23 16:05:47 UTC
+Grammarly Desktop for macOS,DOWNLOADABLE_EXECUTABLES,https://download-mac.grammarly.com/Grammarly.dmg,true,true,,high,,critical,Swift,2021-05-17 15:37:54 UTC,2021-11-23 15:38:20 UTC
+*.grammarly.com,WILDCARD,"",true,true,,,,critical,,2021-06-17 12:58:29 UTC,2024-08-29 08:30:14 UTC
+Capture the Flag,OTHER,"The first hacker who reports the `$FLAG` saved in the document (`document_id: 1198436185`) of the user `h1_ctf@grammarly.com` (`user_id: 1411519194`) will be awarded a **$100K bounty**.
+",true,true,,not_defined,,critical,,2021-07-20 10:27:27 UTC,2024-10-21 10:01:56 UTC
+Superhuman Go,OTHER,"Superhuman Go is a proactive AI assistant that integrates with 100+ apps to coordinate agents and provide context-aware help across your workflow. It works in every tab where you work.
+[Superhuman Go - AI Assistant](https://superhuman.com/products/go-ai-assistant)
+",true,true,,,,critical,,2025-10-15 11:20:28 UTC,2025-11-20 12:15:58 UTC
+superhuman.com,URL,,true,true,,,,critical,,2025-11-12 12:27:42 UTC,2025-11-20 11:53:32 UTC
+*.superhuman.com,WILDCARD,All subdomains of Superhuman.com - third party saas domains are excluded.,true,true,low,low,low,critical,,2025-11-20 11:53:02 UTC,2026-08-03 16:48:32 UTC
+gateway.superhuman.com,URL,,true,true,,,,critical,,2025-11-20 11:53:10 UTC,2025-11-25 13:23:44 UTC
+id.superhuman.com,URL,,true,true,,,,critical,,2025-11-20 11:53:20 UTC,2025-11-25 13:23:44 UTC
+settings.superhuman.com,URL,,true,true,,,,critical,,2025-11-20 11:53:26 UTC,2025-11-20 11:53:26 UTC
+status.coda.io,URL,,false,false,,,,critical,,2025-11-20 12:28:43 UTC,2025-11-21 11:12:15 UTC
+Coda Chrome Extension,OTHER,,true,true,low,low,medium,high,,2025-11-20 12:29:31 UTC,2025-11-20 12:29:31 UTC
+codacontent.io,URL,,true,true,not_defined,not_defined,not_defined,critical,,2025-11-20 12:29:31 UTC,2025-11-21 11:24:06 UTC
+codahosted.io,URL,,true,true,low,low,low,critical,,2025-11-20 12:29:31 UTC,2025-11-21 11:21:02 UTC
+io.coda,APPLE_STORE_APP_ID,,true,true,,,,critical,,2025-11-20 12:29:31 UTC,2025-11-20 12:29:31 UTC
+io.coda.codaapp,GOOGLE_PLAY_APP_ID,,true,true,,,,critical,,2025-11-20 12:29:31 UTC,2025-11-20 12:29:31 UTC
+coda.grammarly.com,URL,,true,true,,,,critical,,2025-11-21 10:38:22 UTC,2025-11-21 10:38:22 UTC
+coda.io,URL,,true,true,,,,critical,,2025-11-21 11:09:02 UTC,2025-11-21 11:09:02 UTC
+*.coda.io,WILDCARD,,true,true,low,low,low,critical,,2025-11-21 11:09:29 UTC,2025-11-21 11:09:46 UTC
+mail.superhuman.com,URL,,true,true,,,,critical,,2026-07-15 08:53:42 UTC,2026-07-15 08:53:42 UTC
+Superhuman Mail Desktop App,OTHER,,true,true,,,,critical,,2026-07-15 08:53:42 UTC,2026-07-15 08:53:42 UTC
+Superhuman Mail Chrome Extension,OTHER,,true,true,,,,critical,,2026-07-15 08:53:42 UTC,2026-07-15 08:53:42 UTC
+com.superhuman.mail,GOOGLE_PLAY_APP_ID,"Superhuman Mail Android app
+https://play.google.com/store/apps/details?id=com.superhuman.mail&hl=en",true,true,,,,critical,,2026-08-07 13:38:36 UTC,2026-08-07 13:42:14 UTC
+com.superhuman.mail ,APPLE_STORE_APP_ID,"Superhuman Mail iOS app
+https://apps.apple.com/us/app/superhuman-mail/id1120837655",true,true,,,,critical,,2026-08-07 13:40:41 UTC,2026-08-07 13:41:47 UTC
+docs.superhuman.com,URL,,true,true,,,,critical,,2026-08-17 11:41:47 UTC,2026-08-17 11:41:47 UTC
