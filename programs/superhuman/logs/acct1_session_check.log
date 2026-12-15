@@ -1,0 +1,65 @@
+### GET https://auth.grammarly.com/v3/user 2026-12-15T09:15:38Z [Cookie: grauth=<redacted>]
+HTTP/2 401 
+thods: DELETE,POST,PUT,GET,OPTIONS,HEAD,PATCH
+access-control-max-age: 5
+access-control-allow-headers: Content-Type,Accept,Origin,Authorization,X-API-Version,X-Client-Type,X-Client-Version,X-Container-Id,X-Features,X-CSRF-Token,X-Consent-Build-Version,X-Consent-Ui-Component,X-Authorization-SuperUser-ResourceId,X-Authorization-SuperUser-ResourceType,X-Authorization-Passport,User-Agent,Grammarly-Auth-Policy,X-Requested-With,traceparent,tracestate,baggage,X-Page-Path,Idempotency-Key
+referrer-policy: no-referrer
+x-gr-trace-id: 110c7cad872e192847946dc66af017b9
+
+{"error":"user_not_authorized"}
+### GET https://auth.grammarly.com/auth/v3/user 2026-12-15T09:15:39Z [Cookie: grauth=<redacted>]
+HTTP/2 401 
+thods: DELETE,POST,PUT,GET,OPTIONS,HEAD,PATCH
+access-control-max-age: 5
+access-control-allow-headers: Content-Type,Accept,Origin,Authorization,X-API-Version,X-Client-Type,X-Client-Version,X-Container-Id,X-Features,X-CSRF-Token,X-Consent-Build-Version,X-Consent-Ui-Component,X-Authorization-SuperUser-ResourceId,X-Authorization-SuperUser-ResourceType,X-Authorization-Passport,User-Agent,Grammarly-Auth-Policy,X-Requested-With,traceparent,tracestate,baggage,X-Page-Path,Idempotency-Key
+referrer-policy: no-referrer
+x-gr-trace-id: 91a2cee44bd16b9326b9c8b9cbc3f741
+
+{"error":"user_not_authorized"}
+### GET https://dox.grammarly.com/documents?filterDocs=all&onlyCnt=true 2026-12-15T09:15:40Z [Cookie: grauth=<redacted>]
+HTTP/2 403 
+rigin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+vary: Origin
+x-xss-protection: 1; mode=block
+x-frame-options: DENY
+x-request-id: 1-6b21053c-76fe78d70d0cb9132a314165
+x-content-type-options: nosniff
+content-security-policy: default-src 'none'
+strict-transport-security: max-age=31536000
+x-powered-by: Jetty
+access-control-allow-origin: https://app.grammarly.com
+access-control-allow-credentials: true
+
+{"info":"unknown client type","status":"error"}
+### GET https://dox.grammarly.com/documents?filterDocs=all&onlyCnt=true +X-Client-Type:DENALI_EDITOR X-API-Version:1 2026-12-15T09:15:51Z [Cookie: grauth=<redacted>]
+HTTP/2 401 
+09f26989
+x-content-type-options: nosniff
+content-security-policy: default-src 'none'
+strict-transport-security: max-age=31536000
+x-powered-by: Jetty
+access-control-allow-origin: https://app.grammarly.com
+access-control-allow-credentials: true
+
+{"info":"csrf token mismatch","status":"error"}
+### GET https://dox.grammarly.com/documents?filterDocs=all&onlyCnt=true +DENALI headers + self-chosen csrf-token cookie/header pair 2026-12-15T09:15:59Z [grauth redacted]
+HTTP/2 401 
+transport-security: max-age=31536000
+x-powered-by: Jetty
+access-control-allow-origin: https://app.grammarly.com
+access-control-allow-credentials: true
+
+{"status":"error","info":"user not found"}
