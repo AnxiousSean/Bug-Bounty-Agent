@@ -75,8 +75,11 @@ The H1 CIA requirements are low on the wildcard web assets and high on the Gramm
 - Outdated Grammarly software versions; outdated user agents; the desktop app's missing address bar.
 - Open ports, banners, version disclosure; MITM and mixed content.
 
-## Accounts we own (no credentials here)
-- (none yet)
+## Accounts we own (no credentials here; sessions live in gitignored `auth/`)
+| # | Product | Email (redacted) | Policy naming | Session status |
+|---|---|---|---|---|
+| acct1 | Grammarly (free) | `hac***tester1.x***@proton.me` | OK (`hackeronetester`) | **Dead** as of 2026-12-15 (`user not found` / `authentication_error`). Probably logged out when acct2 logged in in the same browser. Needs re-capturing from a separate profile. |
+| acct2 | Grammarly (free) | `hac***test2.x***@gmail.com` | **Not compliant**: has `hackeronetest`, not `hackeronetester` | Valid; 1 document |
 
 ## Recon status (2026-12-12)
 - [x] Asset mapping: 1,848 names from CT logs (crt.sh + certspotter) → `recon/subdomains_ct.txt`
@@ -108,7 +111,7 @@ The H1 CIA requirements are low on the wildcard web assets and high on the Gramm
 - **dox document API** (for the CTF and IDOR): `GET /documents/{id}/metadata`, `GET /documents/{id}/download?format=`, `POST /documents/{id}/restore`, `/documents/{id}/ws` (WebSocket), `/docs/:docId`, `/folders/:folderId`. The CTF doc is `1198436185`. Test each read path cross-account with our two accounts first, then against the CTF doc.
 
 ## Recon notes
-- **How to call the dox API:** it needs `X-Client-Type: DENALI_EDITOR`, `X-API-Version: 1`, `Origin: https://app.grammarly.com`, plus a `csrf-token` cookie with a matching `X-CSRF-Token` header. The CSRF check is a plain double-submit that isn't tied to the session (any matching pair passes), which is normal and not reportable on its own. Error messages tell you which piece is missing: `unknown client type`, then `csrf token mismatch`, then `user not found` (bad or anonymous `grauth`).
+- **How to call the dox API:** it needs `X-Client-Type: DENALI_EDITOR`, `X-API-Version: 1`, `Origin: https://app.grammarly.com`, plus a `csrf-token` cookie with a matching `X-CSRF-Token` header. The CSRF check is a plain double-submit that isn't tied to the session (any matching pair passes), which is normal and not reportable on its own. `filterDocs` takes `not_deleted` (or omit it). Error messages tell you which piece is missing: `unknown client type`, then `csrf token mismatch`, then `user not found` (bad or anonymous `grauth`).
 - Grammarly also gives logged-out visitors a `grauth` cookie, so a copied `grauth` can be an anonymous session.
 - **`gateway.ppgr.io` is NOT in scope** (used by the editor for snippets/brand-tones, probably preprod). Do not test it.
 - The editor embeds a Sumo Logic HTTP-collector URL (`sumoUrl`). It is write-only log ingestion, embedded on purpose. Not reportable.
