@@ -1,0 +1,360 @@
+{"host": "3p-access.grammarly.com", "ts": "2026-12-12T05:49:28Z", "code": 404, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 9, "title": null}
+{"host": "account-internal.grammarly.io", "ts": "2026-12-12T05:49:28Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html; charset=UTF-8", "len": 6006, "title": "Account | Grammarly"}
+{"host": "account.grammarly.com", "ts": "2026-12-12T05:49:28Z", "code": 302, "server": null, "location": "https://redirect.grammarly.com/redirect?signin=1&forward=hub", "ctype": "text/html; charset=UTF-8", "len": 133, "title": null}
+{"host": "accounts.superhuman.com", "ts": "2026-12-12T05:49:28Z", "code": 404, "server": null, "location": null, "ctype": "application/json; charset=utf-8", "len": 53, "title": null}
+{"host": "acme.coda.io", "ts": "2026-12-12T05:49:28Z", "code": 200, "server": "CloudFront", "location": null, "ctype": "text/html; charset=utf-8", "len": 200000, "title": "Coda: Your all-in-one collaborative workspace."}
+{"host": "adhoc.coda.io", "ts": "2026-12-12T05:49:28Z", "code": 200, "server": "openresty/1.31.9.1", "location": null, "ctype": "text/html", "len": 56, "title": null}
+{"host": "ai-editor.femetrics.grammarly.io", "ts": "2026-12-12T05:49:28Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "ai-golden-path.pplane.grammarly.io", "ts": "2026-12-12T05:49:28Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 13, "title": null}
+{"host": "anagram.grammarly.io", "ts": "2026-12-12T05:49:28Z", "code": 503, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 162, "title": "503 Service Temporarily Unavailable"}
+{"host": "analytics.preprod-analytics.grammarlyaws.com", "ts": "2026-12-12T05:49:28Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "analytics.qa-analytics.grammarlyaws.com", "ts": "2026-12-12T05:49:28Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "android.femetrics.grammarly.io", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "answers.grammarly.com", "ts": "2026-12-12T05:49:29Z", "code": 301, "server": null, "location": "https://www.grammarly.com/answers", "ctype": "text/html; charset=UTF-8", "len": 108, "title": null}
+{"host": "api-ekms.preprod-ekms.grammarlyaws.com", "ts": "2026-12-12T05:49:29Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "api-ekms.qa-ekms.grammarlyaws.com", "ts": "2026-12-12T05:49:29Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "api.acme.superhuman.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "api.de-provisioner.prod-corp-eng.grammarlyaws.com", "ts": "2026-12-12T05:49:29Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "api.de-provisioner.qa-corp-eng.grammarlyaws.com", "ts": "2026-12-12T05:49:29Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "api.grammarly.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "api.palantir.superhuman.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "api.payments.grammarly.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "api.preprod-growth-vito.grammarlyaws.com", "ts": "2026-12-12T05:49:29Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "api.qa-growth-vito.grammarlyaws.com", "ts": "2026-12-12T05:49:29Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "api.superhuman.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "app.grammarly.com", "ts": "2026-12-12T05:49:29Z", "code": 301, "server": "nginx", "location": "https://www.grammarly.com/1", "ctype": "text/html", "len": 162, "title": "301 Moved Permanently"}
+{"host": "apple.coda.io", "ts": "2026-12-12T05:49:29Z", "code": 302, "server": "CloudFront", "location": "/signin/sso", "ctype": "text/plain; charset=utf-8", "len": 33, "title": null}
+{"host": "apple.qa-genius.grammarlyaws.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 9, "title": null}
+{"host": "applet-bundles-static.grammarly.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": "AmazonS3", "location": null, "ctype": "application/json", "len": 71, "title": null}
+{"host": "applet-bundles.grammarly.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": "CloudFront", "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "applet-bundles.prod-client-platform.grammarlyaws.com", "ts": "2026-12-12T05:49:29Z", "code": 404, "server": "CloudFront", "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "applet-bundles.prod-partner-platform.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "code": 404, "server": "AmazonS3", "location": null, "ctype": "application/json", "len": 71, "title": null}
+{"host": "applet-bundles.qa-client-platform.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "code": 404, "server": "CloudFront", "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "apps-public.grammarly.com", "ts": "2026-12-12T05:49:30Z", "code": 502, "server": "CloudFront", "location": null, "ctype": "text/html", "len": 507, "title": "ERROR: The request could not be satisfied"}
+{"host": "apps-uploads.grammarly.com", "ts": "2026-12-12T05:49:30Z", "code": 404, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 278, "title": null}
+{"host": "assets.extension.grammarly.com", "ts": "2026-12-12T05:49:30Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "assets.grammarly.com", "ts": "2026-12-12T05:49:30Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "assets.mail.superhuman.com", "ts": "2026-12-12T05:49:30Z", "code": 403, "server": "UploadServer", "location": null, "ctype": "application/xml; charset=UTF-8", "len": 113, "title": null}
+{"host": "assignment.preprod-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "assignment.qa-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "assistant.femetrics.grammarly.io", "ts": "2026-12-12T05:49:30Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "auth-secure.preprod-auth.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "auth-secure.qa-auth.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "auth.grammarly.com", "ts": "2026-12-12T05:49:30Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "autoreport.grammarly.com", "ts": "2026-12-12T05:49:30Z", "code": 301, "server": null, "location": "https://www.grammarly.com/", "ctype": "text/html; charset=UTF-8", "len": 101, "title": null}
+{"host": "avi.preprod-data-plane.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "avi.prod-data-plane.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "code": 401, "server": null, "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "avi.qa-data-plane.grammarlyaws.com", "ts": "2026-12-12T05:49:30Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "be.superhuman.com", "ts": "2026-12-12T05:49:30Z", "code": 200, "server": "cloudflare", "location": null, "ctype": "text/html; charset=utf-8", "len": 34874, "title": "Superhuman Email Blast"}
+{"host": "billing.mail.superhuman.com", "ts": "2026-12-12T05:49:30Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 1418, "title": "Manage Your Billing"}
+{"host": "blog.coda.io", "ts": "2026-12-12T05:49:30Z", "code": 301, "server": "CloudFront", "location": "https://coda.io/blog", "ctype": null, "len": 0, "title": null}
+{"host": "blog.grammarly.com", "ts": "2026-12-12T05:49:30Z", "code": 301, "server": null, "location": "https://www.grammarly.com/blog/", "ctype": "text/html; charset=UTF-8", "len": 106, "title": null}
+{"host": "blog.superhuman.com", "ts": "2026-12-12T05:49:30Z", "code": 200, "server": "cloudflare", "location": null, "ctype": "text/html; charset=utf-8", "len": 200000, "title": "Superhuman Blog"}
+{"host": "build-links.coda.io", "ts": "2026-12-12T05:49:31Z", "code": 404, "server": "msys-et", "location": null, "ctype": "text/html", "len": 150, "title": "404 Not Found"}
+{"host": "business-tour.grammarly.com", "ts": "2026-12-12T05:49:31Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 1446, "title": "Grammarly Product Tour"}
+{"host": "caffeine.qa-data-applications.grammarlyaws.com", "ts": "2026-12-12T05:49:31Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "capi-msdk.grammarly.com", "ts": "2026-12-12T05:49:31Z", "code": 404, "server": null, "location": null, "ctype": "application/json;charset=utf-8", "len": 20, "title": null}
+{"host": "capi-restricted.grammarly.com", "ts": "2026-12-12T05:49:31Z", "err": "URLError:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"}
+{"host": "capi-restricted.superhuman.com", "ts": "2026-12-12T05:49:31Z", "err": "URLError:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"}
+{"host": "capi.grammarly.com", "ts": "2026-12-12T05:49:31Z", "code": 404, "server": null, "location": null, "ctype": "application/json;charset=utf-8", "len": 20, "title": null}
+{"host": "capi.superhuman.com", "ts": "2026-12-12T05:49:31Z", "code": 404, "server": null, "location": null, "ctype": "application/json;charset=utf-8", "len": 20, "title": null}
+{"host": "cdn.coda.io", "ts": "2026-12-12T05:49:31Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "cdrn-events-receiver.grammarly.io", "ts": "2026-12-12T05:49:31Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "chargeback-prevention.grammarly.com", "ts": "2026-12-12T05:49:31Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "chromatic.gitlab.grammarly.io", "ts": "2026-12-12T05:49:31Z", "err": "URLError:<urlopen error [Errno 104] Connection reset by peer>"}
+{"host": "click.grammarly.com", "ts": "2026-12-12T05:49:31Z", "code": 303, "server": "iterable-ingress", "location": "https://grammarly.com", "ctype": null, "len": 0, "title": null}
+{"host": "click.notification.grammarly.com", "ts": "2026-12-12T05:49:31Z", "code": 400, "server": null, "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "click.notification.superhuman.com", "ts": "2026-12-12T05:49:31Z", "code": 400, "server": null, "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "click.qa-mise.grammarlyaws.com", "ts": "2026-12-12T05:49:31Z", "code": 303, "server": "iterable-ingress", "location": "https://grammarlyaws.com", "ctype": null, "len": 0, "title": null}
+{"host": "cms.preprod-acquisition-web.grammarlyaws.com", "ts": "2026-12-12T05:49:31Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "cms.qa-acquisition-web.grammarlyaws.com", "ts": "2026-12-12T05:49:31Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "coda-migrations.femetrics.grammarly.io", "ts": "2026-12-12T05:49:31Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "coda-proxy.gitlab.grammarly.io", "ts": "2026-12-12T05:49:31Z", "err": "URLError:<urlopen error [Errno 104] Connection reset by peer>"}
+{"host": "coda.grammarly.com", "ts": "2026-12-12T05:49:31Z", "code": 302, "server": "CloudFront", "location": "https://app.grammarly.com", "ctype": null, "len": 0, "title": null}
+{"host": "coda.io", "ts": "2026-12-12T05:49:31Z", "code": 200, "server": "CloudFront", "location": null, "ctype": "text/html; charset=utf-8", "len": 200000, "title": "Coda: Your all-in-one collaborative workspace."}
+{"host": "codacontent.io", "ts": "2026-12-12T05:49:32Z", "code": 403, "server": "CloudFront", "location": null, "ctype": "text/xml", "len": 146, "title": null}
+{"host": "codahosted.io", "ts": "2026-12-12T05:49:32Z", "code": 404, "server": null, "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "config-qa.extension.grammarly.com", "ts": "2026-12-12T05:49:32Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "config.extension.grammarly.com", "ts": "2026-12-12T05:49:32Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "contenthub-static.grammarly.com", "ts": "2026-12-12T05:49:32Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "image/svg+xml", "len": 3363, "title": null}
+{"host": "course-widgets.grammarly.io", "ts": "2026-12-12T05:49:32Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "crawler-ips.core-prod.grammarlyaws.com", "ts": "2026-12-12T05:49:32Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "crawler-ips.preprod-core.grammarlyaws.com", "ts": "2026-12-12T05:49:32Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "crawler-ips.qa-core.grammarlyaws.com", "ts": "2026-12-12T05:49:32Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "data.grammarly.com", "ts": "2026-12-12T05:49:32Z", "code": 404, "server": null, "location": null, "ctype": "text/html;charset=iso-8859-1", "len": 423, "title": "Error 404 Not Found"}
+{"host": "datareport.grammarly.com", "ts": "2026-12-12T05:49:33Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "demo.grammarly.com", "ts": "2026-12-12T05:49:33Z", "code": 301, "server": "awselb/2.0", "location": "https://app.grammarly.com:443/demo", "ctype": "text/html", "len": 134, "title": "301 Moved Permanently"}
+{"host": "denali-bazel-vpce-qa-core.preprod-testing-tools.grammarlyaws.com", "ts": "2026-12-12T05:49:33Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "denali-bazel.preprod-testing-tools.grammarlyaws.com", "ts": "2026-12-12T05:49:33Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "denali-cli-monitoring.preprod-testing-tools.grammarlyaws.com", "ts": "2026-12-12T05:49:33Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "denali-static.grammarly.com", "ts": "2026-12-12T05:49:33Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "design.superhuman.com", "ts": "2026-12-12T05:49:33Z", "code": 401, "server": "cloudflare", "location": null, "ctype": "text/html; charset=utf-8", "len": 8386, "title": "This site is password protected | Framer"}
+{"host": "designsystem.grammarly.io", "ts": "2026-12-12T05:49:33Z", "code": 302, "server": "awselb/2.0", "location": "https://superhuman-origin.io:443/", "ctype": "text/html", "len": 110, "title": "302 Found"}
+{"host": "developer.grammarly.com", "ts": "2026-12-12T05:49:33Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 22490, "title": "Introduction | API Documentation"}
+{"host": "developer.qa-sandbox.grammarlyaws.com", "ts": "2026-12-12T05:49:33Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "discount.grammarly.com", "ts": "2026-12-12T05:49:33Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "docs-desktop.superhuman.com", "ts": "2026-12-12T05:49:33Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "docs.superhuman.com", "ts": "2026-12-12T05:49:34Z", "code": 302, "server": "CloudFront", "location": "/docs", "ctype": null, "len": 0, "title": null}
+{"host": "download-bundle.grammarly.com", "ts": "2026-12-12T05:49:34Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "download-editor.grammarly.com", "ts": "2026-12-12T05:49:34Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "download-mac.grammarly.com", "ts": "2026-12-12T05:49:34Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "download-mac.superhuman.com", "ts": "2026-12-12T05:49:34Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "download-office.grammarly.com", "ts": "2026-12-12T05:49:34Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "download-windows.grammarly.com", "ts": "2026-12-12T05:49:34Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "download-windows.superhuman.com", "ts": "2026-12-12T05:49:34Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "dox.core-prod.grammarlyaws.com", "ts": "2026-12-12T05:49:35Z", "code": 403, "server": "nginx-clojure", "location": null, "ctype": "application/json;charset=utf-8", "len": 52, "title": null}
+{"host": "dox.grammarly.com", "ts": "2026-12-12T05:49:35Z", "code": 403, "server": "nginx-clojure", "location": null, "ctype": "application/json;charset=utf-8", "len": 52, "title": null}
+{"host": "ed.grammarly.com", "ts": "2026-12-12T05:49:35Z", "code": 301, "server": null, "location": "https://www.grammarly.com", "ctype": "text/html; charset=UTF-8", "len": 100, "title": null}
+{"host": "editor.femetrics.grammarly.io", "ts": "2026-12-12T05:49:35Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "education.superhuman.com", "ts": "2026-12-12T05:49:35Z", "code": 200, "server": "istio-envoy", "location": null, "ctype": "text/html; charset=utf-8", "len": 60757, "title": "Superhuman Academy"}
+{"host": "ekms.preprod-ekms.grammarlyaws.com", "ts": "2026-12-12T05:49:35Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "ekms.qa-ekms.grammarlyaws.com", "ts": "2026-12-12T05:49:35Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "eng-challenge.grammarly.io", "ts": "2026-12-12T05:49:35Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "engage.grammarly.com", "ts": "2026-12-12T05:49:35Z", "code": 403, "server": "AkamaiGHost", "location": null, "ctype": "text/html", "len": 368, "title": "Access Denied"}
+{"host": "event-manager.platform.grammarlyaws.com", "ts": "2026-12-12T05:49:35Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "event-manager.qa-platform.grammarlyaws.com", "ts": "2026-12-12T05:49:35Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "experiences.grammarly.com", "ts": "2026-12-12T05:49:35Z", "code": 500, "server": null, "location": null, "ctype": "text/html; charset=utf-8", "len": 12210, "title": null}
+{"host": "experiment-be.preprod-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:49:35Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "experiment-be.qa-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:49:36Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "extension.femetrics.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-ai-editor.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-assistant.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-at.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-balto.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-csp.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-editor-debug.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-editor.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-extension.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-features-ci.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-githooks.grammarly.io", "ts": "2026-12-12T05:49:36Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-go-ios.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-inkwell.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-js-plugin.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-mac-extension.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-mobile-ios-retail.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-mobile-ios.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-mobile.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-notetaker.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-officeaddin.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-officeaddinjs.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-pl.grammarly.io", "ts": "2026-12-12T05:49:37Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-superhumanhub.grammarly.io", "ts": "2026-12-12T05:49:38Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-support.grammarly.io", "ts": "2026-12-12T05:49:38Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-test.grammarly.io", "ts": "2026-12-12T05:49:38Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-win-extension.grammarly.io", "ts": "2026-12-12T05:49:38Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log-wrex.grammarly.io", "ts": "2026-12-12T05:49:38Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "f-log.grammarly.io", "ts": "2026-12-12T05:49:38Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "faculty.superhuman.com", "ts": "2026-12-12T05:49:38Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 603, "title": "Faculty"}
+{"host": "feature-store-grpc.preprod-feature-store.grammarlyaws.com", "ts": "2026-12-12T05:49:38Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "feature-store-grpc.qa-feature-store.grammarlyaws.com", "ts": "2026-12-12T05:49:38Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "forethougth-api.subscription.grammarlyaws.com", "ts": "2026-12-12T05:49:38Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "fridge.grammarly.com", "ts": "2026-12-12T05:49:38Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "fridge.prod-fridge.grammarlyaws.com", "ts": "2026-12-12T05:49:39Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "funnel.preprod-acquisition-web.grammarlyaws.com", "ts": "2026-12-12T05:49:39Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "funnel.qa-acquisition-web.grammarlyaws.com", "ts": "2026-12-12T05:49:39Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "g-mail.grammarly.com", "ts": "2026-12-12T05:49:39Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "gate.grammarly.com", "ts": "2026-12-12T05:49:39Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "gates.grammarly.com", "ts": "2026-12-12T05:49:39Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "gates.preprod-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:49:39Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "gates.qa-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:49:39Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "gateway.acme.superhuman.com", "ts": "2026-12-12T05:49:39Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "gateway.grammarly.com", "ts": "2026-12-12T05:49:39Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "gateway.gwplane.grammarly.io", "ts": "2026-12-12T05:49:39Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "gateway.palantir.superhuman.com", "ts": "2026-12-12T05:49:39Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "gateway.superhuman.com", "ts": "2026-12-12T05:49:39Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "gb-audit-log-es.preprod-gb-audit-log.grammarlyaws.com", "ts": "2026-12-12T05:49:40Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "gb-audit-log-es.qa-gb-audit-log.grammarlyaws.com", "ts": "2026-12-12T05:49:40Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "gb-audit-log.preprod-gb-audit-log.grammarlyaws.com", "ts": "2026-12-12T05:49:40Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "gb-audit-log.qa-gb-audit-log.grammarlyaws.com", "ts": "2026-12-12T05:49:40Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "gitlab-opal-sync.prod-ei-automations.grammarlyaws.com", "ts": "2026-12-12T05:49:40Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "gnar-rest-public.grammarly.io", "ts": "2026-12-12T05:49:40Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 9, "title": null}
+{"host": "gnar.grammarly.com", "ts": "2026-12-12T05:49:40Z", "code": 404, "server": null, "location": null, "ctype": "application/json", "len": 45, "title": null}
+{"host": "go-ios.femetrics.grammarly.io", "ts": "2026-12-12T05:49:40Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "go.superhuman.com", "ts": "2026-12-12T05:49:40Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 2473, "title": "Superhuman Go"}
+{"host": "goldengate.grammarly.com", "ts": "2026-12-12T05:49:41Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "gram-gpt.grammarly.io", "ts": "2026-12-12T05:49:41Z", "code": 302, "server": null, "location": "https://grammarly.okta.com/oauth2/v1/authorize?response_type=code&client_id=0oa11zjxo0vS7RpUa0x8&redirect_uri=https%3A%2F%2Fgram-gpt.grammarly.io%2F.auth%2Flogin%2FOKTA2%2Fcallback&nonce=1536cf5d6298466cb8442cdd8c9160e4_20261212055441&state=redir%3D%252F&scope=openid+profile+email", "ctype": null, "len": 0, "title": null}
+{"host": "grammarly.com", "ts": "2026-12-12T05:49:41Z", "code": 301, "server": null, "location": "https://www.grammarly.com/", "ctype": "text/html; charset=UTF-8", "len": 101, "title": null}
+{"host": "grant.grammarly.io", "ts": "2026-12-12T05:49:41Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "handbook.grammarly.com", "ts": "2026-12-12T05:49:41Z", "code": 301, "server": null, "location": "https://www.grammarly.com/blog/category/handbook/", "ctype": "text/html; charset=UTF-8", "len": 124, "title": null}
+{"host": "head.coda.io", "ts": "2026-12-12T05:49:41Z", "code": 200, "server": "CloudFront", "location": null, "ctype": "text/html; charset=utf-8", "len": 200000, "title": "Coda: Your all-in-one collaborative workspace."}
+{"host": "herald.pplane.grammarly.io", "ts": "2026-12-12T05:49:41Z", "err": "URLError:<urlopen error _ssl.c:1018: The handshake operation timed out>"}
+{"host": "id.grammarly.com", "ts": "2026-12-12T05:49:41Z", "code": 301, "server": null, "location": "https://www.grammarly.com/", "ctype": "text/html; charset=UTF-8", "len": 101, "title": null}
+{"host": "id.superhuman.com", "ts": "2026-12-12T05:49:41Z", "code": 302, "server": "CloudFront", "location": "https://superhuman.com/v1/mediator/initiate", "ctype": null, "len": 0, "title": null}
+{"host": "identity-admin-preprod.preprod-auth.grammarlyaws.com", "ts": "2026-12-12T05:49:42Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "identity-admin-qa.qa-auth.grammarlyaws.com", "ts": "2026-12-12T05:49:42Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "in.grammarly.com", "ts": "2026-12-12T05:49:42Z", "code": 404, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 9, "title": null}
+{"host": "inkwell.femetrics.grammarly.io", "ts": "2026-12-12T05:49:42Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "interview-proxy.pplane.grammarly.io", "ts": "2026-12-12T05:49:42Z", "code": 404, "server": "BaseHTTP Python/3.15.3", "location": null, "ctype": "application/json", "len": 52, "title": null}
+{"host": "invite.grammarly.com", "ts": "2026-12-12T05:49:42Z", "code": 301, "server": null, "location": "https://www.grammarly.com/business", "ctype": "text/html; charset=UTF-8", "len": 109, "title": null}
+{"host": "ios.femetrics.grammarly.io", "ts": "2026-12-12T05:49:42Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "iosapp-alpha.grammarly.com", "ts": "2026-12-12T05:49:43Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "iosapp-beta.grammarly.com", "ts": "2026-12-12T05:49:43Z", "code": 200, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 1181, "title": "Grammarly Editor requires an update"}
+{"host": "iosapp.grammarly.com", "ts": "2026-12-12T05:49:43Z", "code": 200, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 1181, "title": "Grammarly Editor requires an update"}
+{"host": "irbis.grammarly.com", "ts": "2026-12-12T05:49:43Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "js.grammarly.com", "ts": "2026-12-12T05:49:43Z", "code": 404, "server": "AmazonS3", "location": null, "ctype": "application/javascript", "len": 123, "title": "Not found"}
+{"host": "jupyterhub.preprod-nlp-processing.grammarlyaws.com", "ts": "2026-12-12T05:49:43Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "jupyterhub.qa-nlp-processing.grammarlyaws.com", "ts": "2026-12-12T05:49:43Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "learn.superhuman.com", "ts": "2026-12-12T05:49:44Z", "code": 404, "server": "cloudflare", "location": null, "ctype": "text/plain; charset=utf-8", "len": 47, "title": null}
+{"host": "links.superhuman.com", "ts": "2026-12-12T05:49:44Z", "code": 302, "server": "cloudflare", "location": "https://mail.superhuman.com/", "ctype": "text/html; charset=UTF-8", "len": 143, "title": "302 Found"}
+{"host": "login.femetrics.grammarly.io", "ts": "2026-12-12T05:49:44Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "lti-integration.grammarly.com", "ts": "2026-12-12T05:49:44Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 547, "title": "LTI Integration"}
+{"host": "m.grammarly.com", "ts": "2026-12-12T05:49:44Z", "code": 301, "server": null, "location": "https://www.grammarly.com/", "ctype": "text/html; charset=UTF-8", "len": 101, "title": null}
+{"host": "mac-extension.femetrics.grammarly.io", "ts": "2026-12-12T05:49:44Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "mail.superhuman.com", "ts": "2026-12-12T05:49:44Z", "code": 200, "server": null, "location": null, "ctype": "text/html; charset=utf-8", "len": 7963, "title": "Superhuman"}
+{"host": "mcp.mail.superhuman.com", "ts": "2026-12-12T05:49:44Z", "code": 404, "server": null, "location": null, "ctype": "application/json; charset=utf-8", "len": 53, "title": null}
+{"host": "media.superhuman.com", "ts": "2026-12-12T05:49:44Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "metabase.admin.superhuman.com", "ts": "2026-12-12T05:49:44Z", "code": 302, "server": null, "location": "https://accounts.google.com/o/oauth2/v2/auth?client_id=519320477876-g2u7qaoplqn3fb53gb768kn4dvs7qh73.apps.googleusercontent.com&response_type=code&scope=openid+email&redirect_uri=https://iap.googleapis.com/v1/oauth/clientIds/519320477876-g2u7qaoplqn3fb53gb768kn4dvs7qh73.apps.googleusercontent.com:handleRedirect&code_challenge=GbQJtB6E-St4etVGYTKswNpeQbzBqwVJ2kjdUcinArc&code_challenge_method=S256&cred_ref=true&state=AaMXCssEl9FNF-KJy2IHtYs1CAR6z9VZcq0esEtJlx_qRY_UNUC2a1D0NpQkt7dRy8zAnlRaZFJv1oMSirRTKeDW6FHPb_7JhfP8W2JtKrbnWtSemFBVH7nUvvwXECUvN1PoPW1dkZASmYnvd2soVPFqHW4WQf8G5ldjUKUf8LD1GJQxdZtp5lxbwAx76lGpJKafGdpb9TZRXZpyQkXBvUpfiLNzlmbZeMIAlGdu4S6emZBDeF_q_P62vWbMw6TaPReSDuZFd6LRoZrw9qSy-eLFUdQfdSro0xCdAxSgtfU9JoVRZ53sMfB0h9450N3f8irSdqYnzg7xyLkoNacntTsGdM0nApFvKnkDFf4WUwJL16CwiBha7kbhQEX7hANJykM456cTJx1ttJFep9wM0CjyMP78lKhRgX-HwXlIIl-izQhWtyc0Q7qo1_6-5y56aLZS9GPQivFKDx-nEw6ys7ByiYh0dw-YIF6ZQXHPrgTiybCO8V2lWMFaJVasJ2Y1_Ofp25hIrKIPNiCc_UdYNybybOzCkkh1afyJSa2UEKrAsxmTL-K7kQgCIfaqENn2dzHxKEw35DFc7FjAuXLNXxbk7mSXVcQbl35844dqicm_XtYQQQCq4FUnrHBzrzx0PVWM_rm32fKevOcgErhwkT3ZzXcRbgKqEc2Lt397ywpWZqG8aPJtnJoXwBfg1Q5dNOqTEBVo_8UI8S80cjWdq8i86OUanjkw7goQnTzLuqK2W3B6qIb05xhXZ7cIWcNfcXQKHP7lx3LGQIrZsMMH7_lC5BBYwVvvYyN6nYY4FDOit0_moF6wmvSgcBCKvLP7qTyf4oFbSio9zf0plodO8vafyKPl51UHxS8w_M56D1rfiNNWXbnka1xBGPQTBNGiEUMt9aTyW3s6fI4zQ17DBGHmGx7wD99oIOgUChFVv4g0h-vdPmI-GZSznjAs-hnwIY6uSxBfZSOfZpMGLozc4wGp7h-8guVeTLSTOh_NyDo_sauR3WMQfKvuBha_829wVFowz3g0YYaWNPEDAOY0DpftDXIVcOsjexiy5ACHRynNM4kxRmRY6D_YSFgBapPns1WkCALOu7zD_w3c6Kdf_jZ0m_2hrD7kRyXT6v5A-dhGz-GSYq6i5WZHkyo3dJzdHHvs7rVndYRdbbtnDQmVbWeham6rDMPvFs1mmxCUQK9N8L6GYT7cvGYz0MI6", "ctype": "text/html; charset=UTF-8", "len": 36, "title": null}
+{"host": "msync.grammarly.com", "ts": "2026-12-12T05:49:44Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "narnia.it.grammarlyaws.com", "ts": "2026-12-12T05:49:44Z", "err": "URLError:<urlopen error [Errno 104] Connection reset by peer>"}
+{"host": "notetaker-edge.prod-data-plane.grammarlyaws.com", "ts": "2026-12-12T05:49:44Z", "err": "URLError:<urlopen error [Errno 104] Connection reset by peer>"}
+{"host": "notetaker.femetrics.grammarly.io", "ts": "2026-12-12T05:49:45Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "notetaker.superhuman.com", "ts": "2026-12-12T05:49:45Z", "code": 302, "server": "CloudFront", "location": "/notes", "ctype": null, "len": 0, "title": null}
+{"host": "nspl.grammarly.com", "ts": "2026-12-12T05:49:45Z", "code": 301, "server": null, "location": "https://www.grammarly.com/", "ctype": "text/html; charset=UTF-8", "len": 101, "title": null}
+{"host": "nx.grammarly.io", "ts": "2026-12-12T05:49:45Z", "code": 302, "server": "CloudFront", "location": "https://grammarly.okta.com/oauth2/v1/authorize?client_id=0oauft3vzdw9HdgpG0x7&nonce=5ee1a5c7ce3dfb4884ae672d787e50b21d76ae80328ff2326b9c97319e391f10&redirect_uri=https%3A%2F%2Fnx.grammarly.io%2F_auth_callback&response_type=code&response_mode=query&scope=openid+email+profile&state=68747470733a2f2f6e782e6772616d6d61726c792e696f2f", "ctype": null, "len": 0, "title": null}
+{"host": "nx.prod-client-platform.grammarlyaws.com", "ts": "2026-12-12T05:49:45Z", "code": 302, "server": "CloudFront", "location": "https://grammarly.okta.com/oauth2/v1/authorize?client_id=0oauft3vzdw9HdgpG0x7&nonce=36396a93b613bc2dac2d2ccb1c0f9168a63a30979aa6f658497a4e709d9b9989&redirect_uri=https%3A%2F%2Fnx.grammarly.io%2F_auth_callback&response_type=code&response_mode=query&scope=openid+email+profile&state=68747470733a2f2f6e782e70726f642d636c69656e742d706c6174666f726d2e6772616d6d61726c796177732e636f6d2f", "ctype": null, "len": 0, "title": null}
+{"host": "nx.qa-client-platform.grammarlyaws.com", "ts": "2026-12-12T05:49:45Z", "code": 302, "server": "CloudFront", "location": "https://grammarly.okta.com/oauth2/v1/authorize?client_id=0oauft3vzdw9HdgpG0x7&nonce=ddfbbbc0c213910f897a73091ce36c10f78e7bdabf51304767807ab280869513&redirect_uri=https%3A%2F%2Fnx.qa-client-platform.grammarlyaws.com%2F_auth_callback&response_type=code&response_mode=query&scope=openid+email+profile&state=68747470733a2f2f6e782e71612d636c69656e742d706c6174666f726d2e6772616d6d61726c796177732e636f6d2f", "ctype": null, "len": 0, "title": null}
+{"host": "officeaddin.grammarly.com", "ts": "2026-12-12T05:49:46Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "oktapulse.prod-ei-automations.grammarlyaws.com", "ts": "2026-12-12T05:49:47Z", "err": "URLError:<urlopen error [Errno 104] Connection reset by peer>"}
+{"host": "on-call-bot.pplane.grammarly.io", "ts": "2026-12-12T05:49:56Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 13, "title": null}
+{"host": "onsite.grammarly.io", "ts": "2026-12-12T05:49:57Z", "code": 302, "server": "awselb/2.0", "location": "https://grammarly.okta.com/oauth2/v1/authorize?client_id=0oa157dr5fvOZhVcY0x8&redirect_uri=https%3A%2F%2Fonsite.grammarly.io%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20profile%20email%20groups&state=3wEZoLIn9RtD1hAPP9YK5APzHkPoe%2BMCf4jar8wJ98bX154lsAnv7cZDFa6WJHjLY%2FbpaSonHXawvN92QZJM4RK73B%2FtJPh9bjKu%2BaKhkWkNFb2ohYbZ7PvQvUlZB%2FYo%2B9ietJNz%2FE5UgpT8ehNWTROqDkRq1WgLbfYVKbLmOvwZtgnG7qXSbCc8kIj2ybYeArdnLf1OL9pgwANE%2FQgpF8ExNtUAUJRbjTaYgokzRpZmu22xWA%3D%3D", "ctype": "text/html", "len": 110, "title": "302 Found"}
+{"host": "opsb.prod-ei-automations.grammarlyaws.com", "ts": "2026-12-12T05:49:57Z", "code": 307, "server": null, "location": "/app/", "ctype": "text/html; charset=utf-8", "len": 41, "title": null}
+{"host": "pacq-slack-service.pplane.grammarly.io", "ts": "2026-12-12T05:49:57Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 13, "title": null}
+{"host": "palantir.coda.io", "ts": "2026-12-12T05:49:57Z", "code": 200, "server": "CloudFront", "location": null, "ctype": "text/html; charset=utf-8", "len": 200000, "title": "Coda: Your all-in-one collaborative workspace."}
+{"host": "payments-webhooks.subscription.grammarlyaws.com", "ts": "2026-12-12T05:49:57Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "pp-settings-registry.preprod-settings-registry.grammarlyaws.com", "ts": "2026-12-12T05:49:57Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-affiliate-private.preprod-affiliate.grammarlyaws.com", "ts": "2026-12-12T05:49:57Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-affiliate-public.preprod-affiliate.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-data-private-https.acquisition.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-discount-private.preprod-discount.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-ecosystem-api.preprod-ecosystem-api.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-facade-int-private.preprod-acquisition-web.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-hwr-service.preprod-hwr.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-irbis-private.preprod-irbis.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-lms-service.preprod-lms-service.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-nomos.preprod-institution.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-passport-blue.preprod-passport.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-payments-private-api.preprod-billing.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-payments-webhooks.preprod-billing.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "preprod-privacy.preprod-privacy.grammarlyaws.com", "ts": "2026-12-12T05:49:58Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-proxy-backend-proto.preprod-core.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-sentinel-es.preprod-auth.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-sms-service.preprod-sms-service.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-temporal-server.preprod-billing.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-temporal-ui.preprod-billing.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-uphookhub.preprod-uphookhub.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "preprod-writing-score.preprod-writing-score.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "private-api.preprod-3p-access-manager.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "private-api.qa-3p-access-manager.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "private-api.qa-gromocode.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "private-gateway.qa-control-plane.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "prod-casa-bonita-gp.prod-prodsec.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "code": 307, "server": "uvicorn", "location": "/ui/", "ctype": null, "len": 0, "title": null}
+{"host": "prod-facade-server.acquisition.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)>"}
+{"host": "prod-mise.prod-mise.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "err": "URLError:<urlopen error [Errno 104] Connection reset by peer>"}
+{"host": "prod-ownership-updater-extra.prod-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:49:59Z", "code": 502, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 0, "title": null}
+{"host": "prod-wdautomation.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "code": 302, "server": "awselb/2.0", "location": "https://grammarly.okta.com/oauth2/v1/authorize?client_id=0oa111tk6xxSfZZIe0x8&redirect_uri=https%3A%2F%2Fprod-wdautomation.grammarlyaws.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20profile&state=M%2BGRQqh6S%2F2xrJMUk0vGpTBGIly98BwJgYjtiJ43DbctJ2R8As70blDlB8jioXhB4TqeL3y9WNA%2BbKh7eUbn4oa%2F58qg3GO%2Bt2EL69AUCyWL5KAh%2FDWJ4PsGlbFo5aJlqOHTf3alIMga6ezjUMo8%2BGusB2c5Tw937WdkkMaQN8l2YyO%2BwfoTQTOrpF12lIr%2F1tv0an5fDwKCeXcT7PIYf8hHoSplWEnH9mvta3O5dNpPsu%2BqNuXo", "ctype": "text/html", "len": 110, "title": "302 Found"}
+{"host": "properties.grammarly.com", "ts": "2026-12-12T05:50:00Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "properties.preprod-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "properties.qa-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "public-static.it.grammarly.io", "ts": "2026-12-12T05:50:00Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "qa-affiliate-private.qa-affiliate.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-affiliate-public.qa-affiliate.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-alb-module-example-lambda.qa-sandbox.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-alb-module-example.qa-sandbox.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-artur-demo-33.qa-platform.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-audit-api.qa-institution.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-auth0-test.qa-auth.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-billing-events.qa-billing.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "qa-casa-bonita-gp.qa-prodsec.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "code": 307, "server": "uvicorn", "location": "/ui/", "ctype": null, "len": 0, "title": null}
+{"host": "qa-cortex-glean-connector.qa-platform.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-data-private-https.acquisition.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-discount-private.qa-discount.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-double-oh-seven.qa-core.grammarlyaws.com", "ts": "2026-12-12T05:50:00Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-ecosystem-api.qa-ecosystem-api.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-facade-int-private.qa-acquisition-web.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-first-contribution.qa-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-gitlab-event-manager.qa-platform.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-golden-path-api.qa-platform.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-hackermango-code-review.qa-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-hackermango-config.qa-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-hackermango-gitlab.qa-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-hackermango-people.qa-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-hackermango-testbank.qa-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-hwr-service.qa-hwr.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-irbis-private.qa-irbis.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-lms-service.qa-lms-service.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-lt-gb-audit-log-es.qa-gb-audit-log.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-lt-gb-audit-log.qa-gb-audit-log.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-lt-passport.qa-passport.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-lt-settings-registry.qa-settings-registry.grammarlyaws.com", "ts": "2026-12-12T05:50:01Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-m1-extra.qa-platform.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-medusa.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-nomos.qa-institution.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-ownership-updater-extra.qa-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "code": 502, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 0, "title": null}
+{"host": "qa-ownership-updater.qa-hackermango.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-passport-blue.qa-passport.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-payments-private-api.qa-billing.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-payments-webhooks.qa-billing.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "qa-privacy.qa-privacy.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-scaffolder-api.qa-platform.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-sentinel-es.qa-auth.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-service-naming-module-example.qa-sandbox.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-settings-registry.qa-settings-registry.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-sms-service.qa-sms-service.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-teams-io.qa-teams-io.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-temporal-server.qa-billing.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-temporal-ui.qa-billing.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-uphookhub.qa-uphookhub.grammarlyaws.com", "ts": "2026-12-12T05:50:02Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-writing-score.qa-writing-score.grammarlyaws.com", "ts": "2026-12-12T05:50:03Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "qa-zava-test-to-remove.qa-auth.grammarlyaws.com", "ts": "2026-12-12T05:50:03Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "r.superhuman.com", "ts": "2026-12-12T05:50:03Z", "code": 404, "server": null, "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "redirect.grammarly.com", "ts": "2026-12-12T05:50:03Z", "code": 303, "server": null, "location": "https://redirect.grammarly.com/redirect", "ctype": null, "len": 0, "title": null}
+{"host": "rwsgfy.grammarly.com", "ts": "2026-12-12T05:50:03Z", "code": 200, "server": null, "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "s3-perflog-api.qa-desktop-integrations.grammarlyaws.com", "ts": "2026-12-12T05:50:03Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "s3-storage-api.prod-desktop-integrations.grammarlyaws.com", "ts": "2026-12-12T05:50:03Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "s3-storage-api.qa-desktop-integrations.grammarlyaws.com", "ts": "2026-12-12T05:50:03Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "safe-workloads-api.qa-data-plane.grammarlyaws.com", "ts": "2026-12-12T05:50:03Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "samples-test.extension.grammarlyaws.com", "ts": "2026-12-12T05:50:03Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 4251, "title": "Extension Integration Sample Repository"}
+{"host": "samples.extension.grammarlyaws.com", "ts": "2026-12-12T05:50:03Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 4251, "title": "Extension Integration Sample Repository"}
+{"host": "settings.superhuman.com", "ts": "2026-12-12T05:50:03Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 6081, "title": "Account | Superhuman"}
+{"host": "smith.pplane.grammarly.io", "ts": "2026-12-12T05:50:03Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 788, "title": "Smith pipeline"}
+{"host": "snapshots.grammarly.io", "ts": "2026-12-12T05:50:03Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "text/html", "len": 2189, "title": "Snapshots"}
+{"host": "sso.grammarly.com", "ts": "2026-12-12T05:50:04Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "sso.superhuman.com", "ts": "2026-12-12T05:50:04Z", "code": 302, "server": "nginx", "location": "https://sso.superhuman.com/app/UserHome?iss=https%3A%2F%2Fsso.superhuman.com&session_hint=AUTHENTICATED", "ctype": "text/html;charset=ISO-8859-1", "len": 0, "title": null}
+{"host": "staging.coda.io", "ts": "2026-12-12T05:50:04Z", "code": 200, "server": "CloudFront", "location": null, "ctype": "text/html; charset=utf-8", "len": 200000, "title": "Coda: Your all-in-one collaborative workspace."}
+{"host": "static-web.grammarly.com", "ts": "2026-12-12T05:50:04Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "image/svg+xml", "len": 3363, "title": null}
+{"host": "static.grammarly.com", "ts": "2026-12-12T05:50:04Z", "code": 200, "server": "AmazonS3", "location": null, "ctype": "image/svg+xml", "len": 3363, "title": null}
+{"host": "static.institution.grammarly.com", "ts": "2026-12-12T05:50:04Z", "code": 403, "server": "AmazonS3", "location": null, "ctype": "application/xml", "len": 111, "title": null}
+{"host": "statsig.coda.io", "ts": "2026-12-12T05:50:04Z", "code": 403, "server": null, "location": null, "ctype": "text/plain", "len": 19, "title": null}
+{"host": "stereoscope.preprod-clang-toolkit.grammarlyaws.com", "ts": "2026-12-12T05:50:04Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "stereoscope.qa-clang-toolkit.grammarlyaws.com", "ts": "2026-12-12T05:50:04Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "stripe-integration.grammarly.com", "ts": "2026-12-12T05:50:04Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "subscription.grammarly.com", "ts": "2026-12-12T05:50:04Z", "code": 401, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 34, "title": null}
+{"host": "superhuman-docs.femetrics.grammarly.io", "ts": "2026-12-12T05:50:04Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "superhuman.com", "ts": "2026-12-12T05:50:05Z", "code": 200, "server": "cloudflare", "location": null, "ctype": "text/html; charset=utf-8", "len": 200000, "title": "Superhuman: Docs, Mail, and AI That Work Everywhere"}
+{"host": "superhumanhub.femetrics.grammarly.io", "ts": "2026-12-12T05:50:05Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "tech.grammarly.com", "ts": "2026-12-12T05:50:05Z", "code": 301, "server": null, "location": "https://www.grammarly.com/blog/engineering/", "ctype": "text/html; charset=UTF-8", "len": 118, "title": null}
+{"host": "tokens.grammarly.com", "ts": "2026-12-12T05:50:05Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "trainspotter.platform.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "trainspotter.qa-platform.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}
+{"host": "treatment.grammarly.com", "ts": "2026-12-12T05:50:05Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 36, "title": null}
+{"host": "treatment.preprod-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "treatment.qa-experimentation.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "update-officeaddin.grammarly.com", "ts": "2026-12-12T05:50:05Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 9, "title": null}
+{"host": "update-windows.grammarly.com", "ts": "2026-12-12T05:50:05Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 9, "title": null}
+{"host": "vercel-project-protector.pplane.grammarly.io", "ts": "2026-12-12T05:50:05Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/plain; charset=utf-8", "len": 13, "title": null}
+{"host": "verifi-integration.grammarly.com", "ts": "2026-12-12T05:50:05Z", "code": 403, "server": "awselb/2.0", "location": null, "ctype": "text/html", "len": 118, "title": "403 Forbidden"}
+{"host": "watchtower.private.preprod-watchtower.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "watchtower.private.qa-watchtower.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "err": "URLError:<urlopen error Tunnel connection failed: 502 Bad Gateway>"}
+{"host": "webapp.aspect-workflows.grammarly.io", "ts": "2026-12-12T05:50:05Z", "code": 302, "server": "awselb/2.0", "location": "https://grammarly.okta.com/oauth2/v1/authorize?client_id=0oa1j5ucz0ilE8Oeu0x8&redirect_uri=https%3A%2F%2Fwebapp.aspect-workflows.grammarly.io%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20profile%20email&state=a4Zep%2F5sVvoIVKkxA2eS3j0uplvNwDpL0QjUvfub7FvLpfNUtzyeFTBQVt7yxKI%2FeOpn0mnlsjmtlW%2Bo63Jx1Fkdb4VvEVBLg%2B%2BhfUbFi54FQSXe%2F86U1JOZJDR5lcojwG4vNxoP9n0P01RFbVwQpkQ87DMfzWNYY8o2URP%2FvK7hKAiTnjCcBWx5RKz0mzJjVTpO9zRB3bE3BjAu5Q%2FxLJAEmxprf%2BZExMZmQzsfy46HbY%2F%2Fc%2BZugw%3D%3D", "ctype": "text/html", "len": 110, "title": "302 Found"}
+{"host": "webhooks.preprod-mise.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "webhooks.prod-mise.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "webhooks.qa-mise.grammarlyaws.com", "ts": "2026-12-12T05:50:05Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 23, "title": null}
+{"host": "website.femetrics.grammarly.io", "ts": "2026-12-12T05:50:05Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "win-extension.femetrics.grammarly.io", "ts": "2026-12-12T05:50:05Z", "code": 404, "server": null, "location": null, "ctype": "text/plain; charset=utf-8", "len": 19, "title": null}
+{"host": "ws.apple.qa-genius.grammarlyaws.com", "ts": "2026-12-12T05:50:06Z", "code": 426, "server": null, "location": null, "ctype": null, "len": 0, "title": null}
+{"host": "wstest.grammarly.com", "ts": "2026-12-12T05:50:06Z", "code": 426, "server": null, "location": null, "ctype": "text/plain", "len": 16, "title": null}
+{"host": "www.autoreport.grammarly.com", "ts": "2026-12-12T05:50:06Z", "code": 301, "server": null, "location": "https://www.grammarly.com/", "ctype": "text/html; charset=UTF-8", "len": 101, "title": null}
+{"host": "www.blog.grammarly.com", "ts": "2026-12-12T05:50:06Z", "code": 301, "server": null, "location": "https://www.grammarly.com/", "ctype": "text/html; charset=UTF-8", "len": 101, "title": null}
+{"host": "www.grammarly.com", "ts": "2026-12-12T05:50:06Z", "code": 302, "server": null, "location": "https://www.grammarly.com/1", "ctype": null, "len": 0, "title": null}
+{"host": "www.nspl.grammarly.com", "ts": "2026-12-12T05:50:06Z", "code": 301, "server": null, "location": "https://www.grammarly.com/", "ctype": "text/html; charset=UTF-8", "len": 101, "title": null}
+{"host": "zendesk-webhook.subscription.grammarlyaws.com", "ts": "2026-12-12T05:50:06Z", "code": 403, "server": null, "location": null, "ctype": "application/json", "len": 42, "title": null}

@@ -1,0 +1,246 @@
+### GET https://irbis.grammarly.com/api/greenhouse/call/  2026-12-12T06:10:24Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:24 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+
+### GET https://irbis.grammarly.com/api/greenhouse/call/v1/applications/0  2026-12-12T06:10:25Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:25 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+
+### GET https://irbis.grammarly.com/api/greenhouse/call/v1/users/0  2026-12-12T06:10:26Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:26 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+
+### GET https://irbis.grammarly.com/  2026-12-12T06:10:33Z
+
+HTTP/2 404 
+date: Sat, 12 Dec 2026 06:10:33 GMT
+content-type: text/plain; charset=utf-8
+vary: Origin
+x-content-type-options: nosniff
+cache-control: no-store
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'none'
+
+{"error_msg":"404 Route Not Found"}
+### GET https://irbis.grammarly.com/api/greenhouse/call/v1/applications/0 -H Origin:https://account.grammarly.com 2026-12-12T06:10:34Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:35 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET https://irbis.grammarly.com/health  2026-12-12T06:10:36Z
+
+HTTP/2 200 
+date: Sat, 12 Dec 2026 06:10:36 GMT
+content-type: application/json;charset=utf8
+vary: Origin
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+cache-control: no-store
+content-security-policy: default-src 'none'
+
+{"status": "ok"}
+### GET https://irbis.grammarly.com/api/  2026-12-12T06:10:37Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:37 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET //api/greenhouse/call/v1/applications/0 2026-12-12T06:10:52Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:52 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET /API/greenhouse/call/v1/applications/0 2026-12-12T06:10:53Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:53 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET /%61pi/greenhouse/call/v1/applications/0 2026-12-12T06:10:54Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:54 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET /./api/greenhouse/call/v1/applications/0 2026-12-12T06:10:55Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:55 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET /health/../api/greenhouse/call/v1/applications/0 2026-12-12T06:10:57Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:57 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET /health/..%2fapi/greenhouse/call/v1/applications/0 2026-12-12T06:10:58Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:58 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET /api;/greenhouse/call/v1/applications/0 2026-12-12T06:10:59Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:10:59 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+### GET /api/affiliate/mark 2026-12-12T06:11:00Z
+
+HTTP/2 403 
+date: Sat, 12 Dec 2026 06:11:00 GMT
+content-type: text/html;charset=iso-8859-1
+content-length: 366
+vary: Origin
+vary: Origin
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+content-security-policy: default-src 'none'
+strict-transport-security: max-age=31536000
+cache-control: must-revalidate,no-cache,no-store
+access-control-allow-headers: Content-Type,Accept,Origin,Authorization,X-API-Version,X-Client-Type,X-Client-Version,X-Container-Id,X-Features,X-CSRF-Token,X-Consent-Build-Version,X-Consent-Ui-Component,X-Authorization-SuperUser-ResourceId,X-Authorization-SuperUser-ResourceType,X-Authorization-Passport,User-Agent,Grammarly-Auth-Policy,X-Requested-With,traceparent,tracestate,baggage,X-Page-Path,Idempotency-Key
+x-gr-trace-id### OPTIONS /api/greenhouse/call/v1/applications/0 2026-12-12T06:11:08Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:11:08 GMT
+content-type: text/html
+content-length: 118
+
+### HEAD /api/greenhouse/call/v1/applications/0 2026-12-12T06:11:09Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:11:09 GMT
+content-type: text/html
+content-length: 118
+
+### POST https://irbis.grammarly.com/api/greenhouse/call/v1/applications/0 body={} (user-approved) 2026-12-12T06:16:38Z
+
+HTTP/2 403 
+server: awselb/2.0
+date: Sat, 12 Dec 2026 06:16:38 GMT
+content-type: text/html
+content-length: 118
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+

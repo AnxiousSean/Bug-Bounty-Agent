@@ -1,0 +1,14 @@
+### acct1 GET https://dox.grammarly.com/documents?filterDocs=all&onlyCnt=true 2026-12-15T23:56:46Z [cookies redacted]
+401 {"info":"user not found","status":"error"}
+### acct1 GET https://gateway.grammarly.com/passport/api/v1/passport?features=subscription 2026-12-15T23:56:47Z [cookies redacted]
+401 {"reason":"authentication_error"}
+### acct2 GET https://dox.grammarly.com/documents?filterDocs=all&onlyCnt=true 2026-12-15T23:56:49Z [cookies redacted]
+400 {"status":"error","info":"bad filterDocs param"}
+### acct2 GET https://gateway.grammarly.com/passport/api/v1/passport?features=subscription 2026-12-15T23:56:50Z [cookies redacted]
+200 
+#
+ö‡î‡"
+subscription*ñ
+### acct2 GET https://dox.grammarly.com/documents?onlyCnt=true 2026-12-15T23:57:06Z
+{"cnt":1}
+200

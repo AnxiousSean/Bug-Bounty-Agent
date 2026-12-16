@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa Bonita — Telemetry</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/ui/shared.css">
+<style>
+  body { height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+
+  /* ── Top bar ─────────────────────────────────────────────────────────────── */
+  .topbar {
+    /* Spacing steps; layoutNavigation() lowers them one tier at a time until the header fits on ONE row. */
+    --title-pad: 20px; --tab-pad: 20px; --group-pad: 16px; --tab-font: 13px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: stretch;
+    flex-shrink: 0;
+    min-height: 48px;
+  }
+  .topbar-title {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 0 var(--title-pad) 0 var(--title-pad);
+    border-right: 1px solid var(--border);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* ── Tabs ────────────────────────────────────────────────────────────────── */
+  /* min-width:0 so an overflowing strip scrolls inside its own box instead of
+     shoving the user chip past the right edge of the window. */
+  .tabs { display: flex; align-items: stretch; min-width: 0; flex: 1; overflow-x: auto; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  /* Edge fades tell you there is more to scroll to, in place of a scrollbar. */
+  .tabs.fade-r { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); }
+  .tabs.fade-l { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 36px), transparent); }
+  .tabs.fade-l.fade-r { -webkit-mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
+  .tab {
+    display: flex;
+    flex-shrink: 0;
+    min-height: 44px;
+    align-items: center;
+    padding: 0 var(--tab-pad);
+    font-size: var(--tab-font);
+    font-weight: 500;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+    user-select: none;
+    white-space: nowrap;
+  }
+  .tab:hover { color: var(--text); }
+  .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+  /* ── Tab groups ──────────────────────────────────────────────────────────── */
+  .tab-group { display: flex; flex-shrink: 0; align-items: stretch; }
+  .tab-group-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    flex-shrink: 0;
+    padding: 0 var(--group-pad);
+    font-size: var(--tab-font);
+    font-weight: 500;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    border-right: 1px solid var(--border);
+    user-select: none;
+    white-space: nowrap;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .tab-group-header:hover { color: var(--text); }
+  .tab-group-header.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .tab-group-chevron { font-size: 9px; transition: transform 0.2s; display: inline-block; }
+  .tab-group-header.open .tab-group-chevron { transform: rotate(90deg); }
+  /* The open group's sub-tabs slide out beside its header, on the same row. */
+  .tab-group-items {
+    display: flex; flex-shrink: 0; align-items: stretch;
+    max-width: 0; opacity: 0; overflow: hidden; visibility: hidden;
+    background: rgba(255, 255, 255, 0.03);
+    transition: max-width 0.28s ease, opacity 0.2s ease, visibility 0s linear 0.28s;
+  }
+  .tab-group-items.open {
+    max-width: 720px; opacity: 1; visibility: visible;
+    transition: max-width 0.28s ease, opacity 0.25s ease 0.05s, visibility 0s;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tab-group-items, .tab-group-items.open, .tab, .tab-group-header, .tab-group-chevron { transition: none; }
+  }
+
+
+  /* ── User chip (Okta) ────────────────────────────────────────────────────── */
+  .user-chip {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    padding: 0 16px;
+    font-size: 12px;
+    color: var(--text-muted);
+    border-left: 1px solid var(--border);
+    min-width: 0;            /* shrinkable, so the identity clips before Sign out does */
+    max-width: 320px;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .user-chip.visible { display: flex; }
+  /* The identity can be anything from a short username to a full URL. Let it ellipsize
+     at any width — it is the only part of the bar that may be sacrificed. The full
+     value stays reachable as the title tooltip. */
+  #user-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .btn-logout {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--text-muted);
+    padding: 3px 9px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .btn-logout:hover { color: var(--text); border-color: var(--text-muted); }
+  .btn-logout { flex-shrink: 0; }   /* never the thing that gets squeezed out */
+  .okta-badge {
+    font-size: 12px;
+    color: var(--green);
+    flex-shrink: 0;
+  }
+
+  /* One row at every width. layoutNavigation() adds t1..t4 in turn until the strip fits; after t4 it scrolls
+     inside its own box (with edge fades), and the user chip and Sign out never leave the row. */
+  .user-avatar {
+    display: none; width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0;
+    align-items: center; justify-content: center;
+    background: var(--border); color: var(--text); font-size: 11px; font-weight: 600; text-transform: uppercase;
+  }
+  /* t1 tighter spacing, t2 tightest spacing, t3 email becomes an avatar, t4 short brand + smaller type. */
+  .topbar.t1 { --tab-pad: 14px; --group-pad: 11px; --title-pad: 16px; }
+  .topbar.t2 { --tab-pad: 11px; --group-pad: 9px; --title-pad: 12px; }
+  .topbar.t3, .topbar.t4 { --tab-pad: 11px; --group-pad: 9px; --title-pad: 12px; }
+  .topbar.t3 .user-avatar, .topbar.t4 .user-avatar { display: inline-flex; }
+  /* Visually hidden, not removed: the signed-in identity must stay readable to screen readers and keyboard users. */
+  .topbar.t3 #user-name, .topbar.t4 #user-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .topbar.t3 .user-chip, .topbar.t4 .user-chip { padding: 0 12px; gap: 0; }
+  .topbar.t3 .btn-logout, .topbar.t4 .btn-logout { margin-left: 8px; }
+  .topbar.t4 { --tab-pad: 9px; --group-pad: 8px; --title-pad: 10px; --tab-font: 12px; }
+  .topbar.t4 .brand-full, .topbar.t4 .tab-group-chevron { display: none; }
+  .content { min-height: 0; }
+
+  /* ── Content area ────────────────────────────────────────────────────────── */
+  .content { flex: 1; position: relative; overflow: hidden; }
+
+  .splash {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    gap: 14px;
+    text-align: center;
+  }
+  .splash svg { opacity: 0.25; }
+  .splash p { font-size: 14px; line-height: 1.6; }
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: none;
+  }
+  iframe.active { display: block; }
+
+</style>
+</head>
+<body>
+
+<!-- ── Top bar (title + tabs + connection toggle) ──────────────────────────── -->
+<div class="topbar">
+  <div class="topbar-title"><span class="brand-full">Casa Bonita&nbsp;</span>Telemetry</div>
+  <div class="tabs">
+    <div class="tab active" data-tab="raw" onclick="switchTab('raw')">Raw Data</div>
+    <div class="tab-group">
+      <div class="tab-group-header" data-group="pr" onclick="toggleGroup('pr')">
+        Armitage <span class="tab-group-chevron">▶</span>
+      </div>
+      <div class="tab-group-items" id="group-pr">
+        <div class="tab" data-tab="scans"    onclick="switchTab('scans')">PR Scans</div>
+        <div class="tab" data-tab="merge-stats" onclick="switchTab('merge-stats')">Merge Stats</div>
+        <div class="tab" data-tab="armitage-settings" onclick="switchTab('armitage-settings')">Settings</div>
+      </div>
+    </div>
+    <div class="tab-group">
+      <div class="tab-group-header" data-group="case" onclick="toggleGroup('case')">
+        CASE <span class="tab-group-chevron">▶</span>
+      </div>
+      <div class="tab-group-items" id="group-case">
+        <div class="tab" data-tab="case-tickets" onclick="switchTab('case-tickets')">Tickets</div>
+        <div class="tab" data-tab="case-slack" onclick="switchTab('case-slack')">Slack</div>
+        <div class="tab" data-tab="case-requests" onclick="switchTab('case-requests')">Requests</div>
+        <div class="tab" data-tab="case-costs" onclick="switchTab('case-costs')">Costs</div>
+        <div class="tab" data-tab="case-autonomy" onclick="switchTab('case-autonomy')">Autonomy</div>
+        <div class="tab" data-tab="case-settings" onclick="switchTab('case-settings')">Settings</div>
+      </div>
+    </div>
+    <div class="tab-group">
+      <div class="tab-group-header" data-group="agents" onclick="toggleGroup('agents')">
+        Colin <span class="tab-group-chevron">▶</span>
+      </div>
+      <div class="tab-group-items" id="group-agents">
+        <div class="tab" data-tab="agent-scans" onclick="switchTab('agent-scans')">Agent Scans</div>
+      </div>
+    </div>
+    <div class="tab-group">
+      <div class="tab-group-header" data-group="reviews" onclick="toggleGroup('reviews')">
+        Wintermute <span class="tab-group-chevron">▶</span>
+      </div>
+      <div class="tab-group-items" id="group-reviews">
+        <div class="tab" data-tab="reviews-scans" onclick="switchTab('reviews-scans')">Reviews</div>
+        <div class="tab" data-tab="shipyard" onclick="switchTab('shipyard')">Shipyard</div>
+        <div class="tab" data-tab="wintermute-stats" onclick="switchTab('wintermute-stats')">Stats</div>
+        <div class="tab" data-tab="wintermute-costs" onclick="switchTab('wintermute-costs')">Costs</div>
+      </div>
+    </div>
+    <div class="tab-group">
+      <div class="tab-group-header" data-group="legba" onclick="toggleGroup('legba')">
+        Legba <span class="tab-group-chevron">▶</span>
+      </div>
+      <div class="tab-group-items" id="group-legba">
+        <div class="tab" data-tab="legba" onclick="switchTab('legba')">RFP Answers</div>
+      </div>
+    </div>
+    <div class="tab-group">
+      <div class="tab-group-header" data-group="molly" onclick="toggleGroup('molly')">
+        Molly <span class="tab-group-chevron">▶</span>
+      </div>
+      <div class="tab-group-items" id="group-molly">
+        <div class="tab" data-tab="molly" onclick="switchTab('molly')">Ownership</div>
+      </div>
+    </div>
+    <div class="tab-group">
+      <div class="tab-group-header" data-group="dixie" onclick="toggleGroup('dixie')">
+        Dixie Flatline <span class="tab-group-chevron">▶</span>
+      </div>
+      <div class="tab-group-items" id="group-dixie">
+        <div class="tab" data-tab="destroyer-stats" onclick="switchTab('destroyer-stats')">Stats</div>
+        <div class="tab" data-tab="destroyer-scans" onclick="switchTab('destroyer-scans')">Findings</div>
+      </div>
+    </div>
+    <div class="tab" data-tab="bounty-calculator" onclick="switchTab('bounty-calculator')">Bounty Calc</div>
+  </div>
+  <div class="user-chip" id="user-chip" style="margin-left:auto">
+    <span class="user-avatar" id="user-avatar" aria-hidden="true"></span>
+    <span id="user-name"></span>
+    <button class="btn-logout" onclick="logoutOkta()">Sign out</button>
+  </div>
+</div>
+
+<!-- ── Content ─────────────────────────────────────────────────────────────── -->
+<div class="content">
+  <div class="splash" id="splash">
+    <svg width="52" height="52" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24">
+      <path d="M9 17H7A5 5 0 017 7h2M15 7h2a5 5 0 010 10h-2M8 12h8"/>
+    </svg>
+    <p>Loading&hellip;</p>
+  </div>
+  <iframe id="frame-raw"                  title="Raw Data"></iframe>
+  <iframe id="frame-scans"               title="PR Scans"></iframe>
+  <iframe id="frame-merge-stats"         title="Merge Stats"></iframe>
+  <iframe id="frame-armitage-settings"  title="Armitage Settings"></iframe>
+  <iframe id="frame-case-tickets"       title="CASE Tickets"></iframe>
+  <iframe id="frame-case-slack"         title="CASE Slack"></iframe>
+  <iframe id="frame-case-requests"      title="CASE Requests"></iframe>
+  <iframe id="frame-case-costs"         title="CASE Costs"></iframe>
+  <iframe id="frame-case-autonomy"      title="CASE Autonomy"></iframe>
+  <iframe id="frame-case-settings"      title="CASE Settings"></iframe>
+  <iframe id="frame-agent-scans"        title="Agent Scans"></iframe>
+  <iframe id="frame-reviews-scans"      title="Review Scans"></iframe>
+  <iframe id="frame-shipyard"           title="Shipyard"></iframe>
+  <iframe id="frame-wintermute-stats"   title="Wintermute Stats"></iframe>
+  <iframe id="frame-wintermute-costs"   title="Wintermute Costs"></iframe>
+  <iframe id="frame-legba"              title="Legba"></iframe>
+  <iframe id="frame-molly"              title="Molly Ownership"></iframe>
+  <iframe id="frame-destroyer-stats"   title="Dixie Flatline — Stats"></iframe>
+  <iframe id="frame-destroyer-scans"   title="Dixie Flatline — Findings"></iframe>
+  <iframe id="frame-bounty-calculator" title="Bounty Calculator"></iframe>
+</div>
+
+<script src="/ui/shared.js"></script>
+<script>
+const TABS = {
+  raw:                  { frameId: 'frame-raw',                 src: '/ui/log-viewer.html'         },
+  scans:                { frameId: 'frame-scans',               src: '/ui/pipeline-view.html'       },
+  'merge-stats':        { frameId: 'frame-merge-stats',         src: '/ui/armitage-merge-stats.html' },
+  'armitage-settings':  { frameId: 'frame-armitage-settings',   src: '/ui/armitage-settings.html'   },
+  'case-tickets':       { frameId: 'frame-case-tickets',        src: '/ui/case-tickets.html'        },
+  'case-slack':         { frameId: 'frame-case-slack',          src: '/ui/case-slack.html'          },
+  'case-requests':      { frameId: 'frame-case-requests',       src: '/ui/case-requests.html'       },
+  'case-costs':         { frameId: 'frame-case-costs',          src: '/ui/case-costs.html'          },
+  'case-autonomy':      { frameId: 'frame-case-autonomy',       src: '/ui/case-autonomy.html'       },
+  'case-settings':      { frameId: 'frame-case-settings',       src: '/ui/case-settings.html'       },
+  'agent-scans':        { frameId: 'frame-agent-scans',         src: '/ui/agent-scans.html'         },
+  'reviews-scans':      { frameId: 'frame-reviews-scans',       src: '/ui/reviews.html'             },
+  'shipyard':           { frameId: 'frame-shipyard',            src: '/ui/shipyard.html'             },
+  'wintermute-stats':   { frameId: 'frame-wintermute-stats',    src: '/ui/wintermute-stats.html'    },
+  'wintermute-costs':   { frameId: 'frame-wintermute-costs',    src: '/ui/wintermute-costs.html'    },
+  'legba':              { frameId: 'frame-legba',               src: '/ui/legba.html'               },
+  'molly':              { frameId: 'frame-molly',               src: '/ui/molly.html'               },
+  'destroyer-stats':    { frameId: 'frame-destroyer-stats',     src: '/ui/destroyer-stats.html'     },
+  'destroyer-scans':    { frameId: 'frame-destroyer-scans',     src: '/ui/destroyer-reviews.html'   },
+  'bounty-calculator':  { frameId: 'frame-bounty-calculator',   src: '/ui/bounty-calculator.html'   },
+};
+
+// Tab groups: map groupId → member tab keys
+const TAB_GROUPS = {
+  pr:      ['scans', 'merge-stats', 'armitage-settings'],
+  case:    ['case-tickets', 'case-slack', 'case-requests', 'case-costs', 'case-autonomy', 'case-settings'],
+  agents:  ['agent-scans'],
+  reviews: ['reviews-scans', 'shipyard', 'wintermute-stats', 'wintermute-costs'],
+  legba:   ['legba'],
+  molly:   ['molly'],
+  dixie:   ['destroyer-stats', 'destroyer-scans'],
+};
+
+// Reverse map: tab key → groupId
+const TAB_TO_GROUP = {};
+for (const [groupId, tabs] of Object.entries(TAB_GROUPS)) {
+  for (const tab of tabs) TAB_TO_GROUP[tab] = groupId;
+}
+
+let activeTab = 'raw';
+const frameLoaded = {};   // src has been assigned (lazy-load gate)
+const frameReady  = {};   // iframe's `load` event has fired (safe to postMessage)
+
+// ── Init ──────────────────────────────────────────────────────────────────────
+
+window.addEventListener('load', async () => {
+  // Check auth — redirect to login if no Okta session
+  if (!hasAuth()) {
+    window.location.replace('/auth/callback');
+    return;
+  }
+
+  // Store API base override from server config (env var TELEMETRY_API_URL)
+  try {
+    const cfg = await fetch('/auth/config').then(r => r.json());
+    if (cfg.api_url) sessionStorage.setItem('cbgp-api-base', cfg.api_url);
+  } catch { /* use origin */ }
+
+  // Show user chip
+  const user = getOktaUser();
+  if (user && (user.email || user.name)) {
+    const who = user.email || user.name;
+    const nameEl = document.getElementById('user-name');
+    nameEl.textContent = who;
+    nameEl.title = who;          // narrow screens clip this — keep the full value reachable
+    document.getElementById('user-avatar').textContent = who.trim().charAt(0);
+    document.getElementById('user-chip').title = who;   // the avatar-only layout keeps the identity on hover
+    document.getElementById('user-chip').classList.add('visible');
+    layoutNavigation();
+  }
+
+  // Deep-link via URL params: ?tab=<tabKey>&run=<scanId> (or ?scan=<scanId>).
+  // Switches to the requested tab and forwards an open-scan postMessage to the
+  // iframe once it loads. Emitted by external systems (Slack, Coda/Jira/Linear
+  // findings comments) to land directly on a specific review.
+  const urlParams = new URLSearchParams(window.location.search);
+  const tabParam = urlParams.get('tab');
+  const runParam = urlParams.get('run') || urlParams.get('scan');
+  // Restore the last-viewed tab across refreshes; an explicit ?tab= still wins.
+  const savedTab = localStorage.getItem('cbgp-active-tab');
+  if (savedTab && TABS[savedTab]) {
+    activeTab = savedTab;
+  }
+  if (tabParam && TABS[tabParam]) {
+    activeTab = tabParam;
+  }
+
+  expandGroupForTab(activeTab);
+  document.querySelectorAll('.tab').forEach(el =>
+    el.classList.toggle('active', el.dataset.tab === activeTab)
+  );
+  updateGroupActiveState(activeTab);
+  showActiveTab();
+
+  if (runParam && TABS[activeTab]) {
+    const { frameId } = TABS[activeTab];
+    const frame = document.getElementById(frameId);
+    const send = () => frame.contentWindow?.postMessage({ type: 'open-scan', scanId: runParam }, '*');
+    if (frameReady[activeTab]) {
+      setTimeout(send, 0);
+    } else {
+      // Iframe's JS hasn't initialized yet — wait for the load event so the
+      // child's message listener is registered before we postMessage.
+      frame.addEventListener('load', send, { once: true });
+    }
+  }
+});
+
+// ── Tab groups ────────────────────────────────────────────────────────────────
+
+// One row, always. Instead of stacking into extra rows, step the spacing down (t1..t4) until the
+// strip fits, measured from the real widths so zoom, font size, a long email and the open group all count.
+const topbar = document.querySelector('.topbar');
+const topicStrip = document.querySelector('.tabs');
+const groupItems = new Map(Object.keys(TAB_GROUPS).map(id =>
+  [id, document.getElementById(`group-${id}`)]));
+const TIERS = ['', 't1', 't2', 't3', 't4'];
+
+function stripOverflows() {
+  const title = document.querySelector('.topbar-title').getBoundingClientRect().width;
+  const chip = document.getElementById('user-chip');
+  const chipW = chip.classList.contains('visible') ? chip.getBoundingClientRect().width : 0;
+  const topics = [...topicStrip.querySelectorAll(':scope > .tab, .tab-group-header')]
+    .reduce((sum, el) => sum + el.getBoundingClientRect().width, 0);
+  const open = [...groupItems.values()].filter(el => el.classList.contains('open'))
+    .reduce((sum, el) => sum + el.scrollWidth, 0);        // natural width, even while it is still sliding open
+  return topics + open + 1 > topbar.clientWidth - title - chipW;
+}
+
+function updateFades() {
+  const max = topicStrip.scrollWidth - topicStrip.clientWidth;
+  topicStrip.classList.toggle('fade-l', topicStrip.scrollLeft > 2);
+  topicStrip.classList.toggle('fade-r', topicStrip.scrollLeft < max - 2);
+}
+
+function layoutNavigation() {
+  let fit = '';
+  for (const tier of TIERS) {
+    topbar.classList.remove(...TIERS.filter(Boolean));
+    if (tier) topbar.classList.add(tier);
+    fit = tier;
+    if (!stripOverflows()) break;                          // reads force layout, so each tier is measured for real
+  }
+  topbar.dataset.tier = fit || 't0';
+  updateFades();
+}
+topicStrip.addEventListener('scroll', updateFades, { passive: true });
+let navScrollTimer;
+for (const ev of ['wheel', 'pointerdown', 'touchstart']) topicStrip.addEventListener(ev, () => clearTimeout(navScrollTimer), { passive: true });
+
+function setOpenGroup(groupId) {
+  for (const [id, items] of groupItems) {
+    const open = id === groupId;
+    items.classList.toggle('open', open);
+    const header = document.querySelector(`[data-group="${id}"]`);
+    header.classList.toggle('open', open);
+    header.setAttribute('aria-expanded', String(open));
+  }
+  layoutNavigation();
+  // The sub-tabs finish sliding after ~0.3 s; bring the open group or its active tab into view then. Only the latest
+  // request runs, and touching the strip cancels it, so a stale timer never moves the strip after you navigated.
+  clearTimeout(navScrollTimer);
+  navScrollTimer = setTimeout(() => {
+    layoutNavigation();
+    (document.querySelector('.tab-group-items.open .tab.active') || document.querySelector('.tab-group-header.open'))
+      ?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+  }, 320);
+}
+
+function toggleGroup(groupId) {
+  setOpenGroup(groupItems.get(groupId).classList.contains('open') ? null : groupId);
+  document.querySelector(`[data-group="${groupId}"]`).scrollIntoView({ block: 'nearest', inline: 'nearest' });
+}
+
+function expandGroupForTab(tab) {
+  setOpenGroup(TAB_TO_GROUP[tab] || null);
+  document.querySelector(`.tab[data-tab="${tab}"]`)?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+}
+
+// The strip also changes size when the user chip appears or the identity changes, with no resize of the bar.
+const navObserver = new ResizeObserver(layoutNavigation);
+navObserver.observe(topbar);
+navObserver.observe(topicStrip);
+// A group opening or closing changes how much has to fit, whichever code path did it.
+const groupWatcher = new MutationObserver(layoutNavigation);
+for (const items of groupItems.values()) groupWatcher.observe(items, { attributes: true, attributeFilter: ['class'] });
+window.addEventListener('load', layoutNavigation);
+document.fonts.ready.then(layoutNavigation);
+
+function updateGroupActiveState(tab) {
+  for (const [groupId, tabs] of Object.entries(TAB_GROUPS)) {
+    const header = document.querySelector(`[data-group="${groupId}"]`);
+    if (header) header.classList.toggle('active', tabs.includes(tab));
+  }
+}
+
+// ── Tab switching ─────────────────────────────────────────────────────────────
+
+function switchTab(tab) {
+  if (tab === activeTab) return;
+  localStorage.setItem('cbgp-active-tab', tab);
+  expandGroupForTab(tab);
+  document.querySelectorAll('.tab').forEach(el =>
+    el.classList.toggle('active', el.dataset.tab === tab)
+  );
+  updateGroupActiveState(tab);
+  activeTab = tab;
+  showActiveTab();
+}
+
+function showActiveTab() {
+  for (const { frameId } of Object.values(TABS)) {
+    document.getElementById(frameId).classList.remove('active');
+  }
+
+  document.getElementById('splash').style.display = 'none';
+
+  const { frameId, src } = TABS[activeTab];
+  const frame = document.getElementById(frameId);
+
+  // Lazy-load: only set src the first time this tab becomes active. Track
+  // load-completion separately from src-assignment so deep-link postMessage
+  // sends can wait for the iframe's JS to actually be ready.
+  if (!frameLoaded[activeTab]) {
+    frame.addEventListener('load', () => { frameReady[activeTab] = true; }, { once: true });
+    frame.src = src;
+    frameLoaded[activeTab] = true;
+  }
+
+  frame.classList.add('active');
+}
+
+// A ticket key clicked in another tab (e.g. Requests) opens that ticket in the Tickets tab.
+function openTicket(key) {
+  if (!/^[\w.-]+$/.test(key || '')) return;
+  const tab = 'case-tickets';
+  const alreadyReady = !!frameReady[tab];
+  switchTab(tab);
+  const frame = document.getElementById(TABS[tab].frameId);
+  const send = () => frame.contentWindow?.postMessage({ type: 'open-ticket', key }, '*');
+  if (alreadyReady) {
+    send();
+  } else {
+    frame.addEventListener('load', send, { once: true });
+  }
+}
+
+window.addEventListener('message', (e) => {
+  if (e.data?.type === 'open-ticket') { openTicket(e.data.key); return; }
+  if (e.data?.type !== 'open-scan') return;
+  const { tab, prNum, sha, repo, scanId } = e.data;
+  const alreadyReady = !!frameReady[tab];  // capture before switchTab sets src
+  switchTab(tab);
+  const { frameId } = TABS[tab];
+  const frame = document.getElementById(frameId);
+  const send = () => frame.contentWindow?.postMessage({ type: 'open-scan', prNum, sha, repo, scanId }, '*');
+  if (alreadyReady) {
+    send();
+  } else {
+    frame.addEventListener('load', send, { once: true });
+  }
+});
+
+</script>
+</body>
+</html>
