@@ -1,0 +1,4 @@
+### new GET https://auth.grammarly.com/v3/user/oranonymous?app=denali_editor 2026-12-16T00:48:51Z [cookies redacted]
+new 200 {'id': '323***', 'email': 'hac***2.xathos@proton.me', 'anonymous': False, 'type': 'Free', 'keys': 32}
+### 2 GET https://auth.grammarly.com/v3/user/oranonymous?app=denali_editor 2026-12-16T00:48:53Z [cookies redacted]
+2 200 {'id': '323***', 'email': 'hac***2.xathos@gmail.com', 'anonymous': False, 'type': 'Free', 'keys': 32}

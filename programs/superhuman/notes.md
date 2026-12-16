@@ -78,8 +78,8 @@ The H1 CIA requirements are low on the wildcard web assets and high on the Gramm
 ## Accounts we own (no credentials here; sessions live in gitignored `auth/`)
 | # | Product | Email (redacted) | Policy naming | Session status |
 |---|---|---|---|---|
-| acct1 | Grammarly (free) | `hac***tester1.x***@proton.me` | OK (`hackeronetester`) | **Dead** as of 2026-12-15 (`user not found` / `authentication_error`). Probably logged out when acct2 logged in in the same browser. Needs re-capturing from a separate profile. |
-| acct2 | Grammarly (free) | `hac***test2.x***@gmail.com` | **Not compliant**: has `hackeronetest`, not `hackeronetester` | Valid; 1 document |
+| acct1 | Grammarly (free) | `hac***tester1.x***@proton.me` | OK (`hackeronetester`) | **Dead** as of 2026-12-15 (`user not found` / `authentication_error`). Probably logged out when acct2 logged in in the same browser. Needs re-capturing from a separate Firefox profile (acct2 was captured in the same browser, container `gqju…`). |
+| acct2 | Grammarly (free) | `hac***tester2.x***@proton.me` | OK (`hackeronetester`) | **Valid** (verified 2026-12-16 via `GET auth.grammarly.com/v3/user/oranonymous`). Re-created to replace a non-compliant `hackeronetest2…@gmail.com` account, which is retired and not used for testing. |
 
 ## Recon status (2026-12-12)
 - [x] Asset mapping: 1,848 names from CT logs (crt.sh + certspotter) → `recon/subdomains_ct.txt`
@@ -112,6 +112,7 @@ The H1 CIA requirements are low on the wildcard web assets and high on the Gramm
 
 ## Recon notes
 - **How to call the dox API:** it needs `X-Client-Type: DENALI_EDITOR`, `X-API-Version: 1`, `Origin: https://app.grammarly.com`, plus a `csrf-token` cookie with a matching `X-CSRF-Token` header. The CSRF check is a plain double-submit that isn't tied to the session (any matching pair passes), which is normal and not reportable on its own. `filterDocs` takes `not_deleted` (or omit it). Error messages tell you which piece is missing: `unknown client type`, then `csrf token mismatch`, then `user not found` (bad or anonymous `grauth`).
+- **Who am I:** `GET https://auth.grammarly.com/v3/user/oranonymous?app=denali_editor` returns id, email and plan for the session (`anonymous:true` when logged out).
 - Grammarly also gives logged-out visitors a `grauth` cookie, so a copied `grauth` can be an anonymous session.
 - **`gateway.ppgr.io` is NOT in scope** (used by the editor for snippets/brand-tones, probably preprod). Do not test it.
 - The editor embeds a Sumo Logic HTTP-collector URL (`sumoUrl`). It is write-only log ingestion, embedded on purpose. Not reportable.
